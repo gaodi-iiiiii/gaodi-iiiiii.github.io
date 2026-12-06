@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="为网页工具建立一致的状态反馈。高地的交互动效设计案例。">
+  <title>字节小程序开发者平台 — 高地 Gao Di</title>
+  <link rel="icon" href='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%225%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23dbf69f%22/%3E%3C/svg%3E'>
+  <link rel="stylesheet" href="site.css">
+  <script src="demos.js" defer></script>
+</head>
+<body class="case-page" id="top">
+  <a class="skip" href="#case-story">跳到项目介绍</a>
+  <header class="masthead frame">
+    <a class="wordmark" href="./" aria-label="高地，回到首页">GAO DI<span>.</span></a>
+    <nav aria-label="主导航"><a href="./#developer">返回作品时间线</a></nav>
+  </header>
+  <main class="frame case-main">
+    <header class="case-header"><p class="eyebrow"><time datetime="2021">2021 档案</time><span aria-hidden="true"> / </span>Web 产品</p><h1>字节小程序开发者平台</h1><p class="case-deck">为网页工具建立一致的状态反馈</p><p class="case-scope">Web 动效语言定义与研发交付</p></header>
+    <div class="case-cover"><div class="cover cover-image developer-image" style="--cover-name: cover-developer" role="img" aria-label="旧站公开展示的字节小程序开发者平台"><img src="developer.webp" fetchpriority="high" alt=""></div><a class="jump-play" href="#play">观看作品</a></div>
+    <section class="case-media" id="play" aria-labelledby="media-title"><div class="case-media-heading"><h2 id="media-title">作品播放</h2></div><div data-playlist><figure class="clip" id="clip-0" data-panel="0"><div class="demo-player" data-demo="developer">
+    <div class="player-stage"><canvas width="1120" height="630" role="img" aria-label="Web 动效语言的动态演示"></canvas><button class="screen-play" data-start type="button" aria-label="播放Web 动效语言"></button></div>
+    <div class="player-controls"><button type="button" data-toggle>播放</button><label class="visually-hidden" for="developer-seek">播放进度</label><input id="developer-seek" data-seek type="range" min="0" max="100" value="0" step="0.1"><output data-clock>0:00</output><button type="button" data-reset>重播</button></div>
+    <noscript><p>请启用 JavaScript 以播放交互复现。</p></noscript>
+  </div><figcaption>交互复现 · 面板开启、选择项目、操作状态确认</figcaption></figure></div></section>
+    <div class="case-layout" id="case-story">
+      <nav class="case-nav" aria-label="项目章节"><a href="#background">项目背景</a><a href="#role">我的职责</a><a href="#design">设计内容</a><a href="#reflection">项目总结</a></nav>
+      <article class="case-story">
+        <section id="background"><h2>项目背景</h2><p>开发者在 Web 平台完成小程序的配置和管理。这里的动效服务于操作流程，需要让用户看清内容从哪里打开、状态何时改变，以及当前操作是否完成。</p></section>
+        <section id="role"><h2>我的职责</h2><p>我负责定义平台的 Web 端动效语言，输出设计方案，并与研发一起检查交付后的表现。</p></section>
+        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>界面过渡与操作反馈分层</h3><p>页面和面板的运动交代结构关系。更短的反馈用于点击、选中和状态更新，使信息密集的操作保持节奏。</p></div><div class="chapter"><h3>为研发提供可沿用的规则</h3><p>按触发条件、初始和目标状态描述动效，并通过样例说明视觉层级与时序。展示使用简化界面呈现这类规则的阅读逻辑。</p></div></section>
+        <section id="reflection"><h2>项目总结</h2><p>搭建工具型产品的动效语言，主要解决界面关系、状态确认和重复场景的一致性。具体案例从旧站归档整理。</p></section>
+      </article>
+    </div>
+    <nav class="case-footer" aria-label="继续浏览"><a href="./#developer">返回作品时间线</a><a href="quiz.html"><span>下一个项目</span>头号英雄</a></nav>
+  </main>
+  <footer class="footer frame"><span>高地 · GAO DI</span><a href="https://github.com/gaodi-iiiiii" rel="me">GitHub</a><a href="#top">回到顶部</a></footer>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="用游戏角色、倒计时和奖励呈现学习状态。高地的交互动效设计案例。">
+  <title>知识乐园与学习游戏 — 高地 Gao Di</title>
+  <link rel="icon" href='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%225%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23dbf69f%22/%3E%3C/svg%3E'>
+  <link rel="stylesheet" href="site.css">
+  <script src="demos.js" defer></script>
+</head>
+<body class="case-page" id="top">
+  <a class="skip" href="#case-story">跳到项目介绍</a>
+  <header class="masthead frame">
+    <a class="wordmark" href="./" aria-label="高地，回到首页">GAO DI<span>.</span></a>
+    <nav aria-label="主导航"><a href="./#learning">返回作品时间线</a></nav>
+  </header>
+  <main class="frame case-main">
+    <header class="case-header"><p class="eyebrow"><time datetime="2019">2019</time><span aria-hidden="true"> / </span>学习游戏</p><h1>知识乐园与学习游戏</h1><p class="case-deck">用游戏角色、倒计时和奖励呈现学习状态</p><p class="case-scope">知识乐园、肥猫大作战及数独动效</p></header>
+    <div class="case-cover"><div class="cover cover-image learning-image" style="--cover-name: cover-learning" role="img" aria-label="数独游戏中的完成反馈"><img src="cat.webp" fetchpriority="high" alt=""></div><a class="jump-play" href="#play">观看作品</a></div>
+    <section class="case-media" id="play" aria-labelledby="media-title"><div class="case-media-heading"><h2 id="media-title">作品播放</h2><div class="media-options" aria-label="选择片段"><button type="button" aria-controls="clip-0" data-clip="0" aria-pressed="true">肥猫大作战倒计时</button><button type="button" aria-controls="clip-1" data-clip="1" aria-pressed="false">数独正确反馈</button><button type="button" aria-controls="clip-2" data-clip="2" aria-pressed="false">知识乐园动物反馈</button></div></div><div data-playlist><figure class="clip" id="clip-0" data-panel="0"><div class="player-stage"><video controls playsinline preload="metadata" aria-label="肥猫大作战倒计时" poster="cat.webp"><source src="learning-countdown.mp4" type="video/mp4"><a href="learning-countdown.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放肥猫大作战倒计时" hidden></button></div><figcaption>原始作品 · 进入挑战前的节奏提示</figcaption></figure>
+<figure class="clip" id="clip-1" data-panel="1"><div class="player-stage"><video controls playsinline preload="none" aria-label="数独正确反馈" poster="cat.webp"><source src="learning-answer.mp4" type="video/mp4"><a href="learning-answer.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放数独正确反馈" hidden></button></div><figcaption>原始作品 · 回答正确时的结算提示</figcaption></figure>
+<figure class="clip" id="clip-2" data-panel="2"><div class="player-stage"><video controls playsinline preload="none" aria-label="知识乐园动物反馈" poster="cat.webp"><source src="learning-farm.mp4" type="video/mp4"><a href="learning-farm.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放知识乐园动物反馈" hidden></button></div><figcaption>原始作品 · 点击动物的动作反馈</figcaption></figure></div></section>
+    <div class="case-layout" id="case-story">
+      <nav class="case-nav" aria-label="项目章节"><a href="#background">项目背景</a><a href="#role">我的职责</a><a href="#design">设计内容</a><a href="#reflection">项目总结</a></nav>
+      <article class="case-story">
+        <section id="background"><h2>项目背景</h2><p>学习玩法需要把正在做什么、是否完成和下一步可以做什么交代给儿童。养成场景还有长时间存在的动物状态，需要用较轻的循环表现。</p></section>
+        <section id="role"><h2>我的职责</h2><p>我为知识乐园制作动物角色、等待与收获等反馈，也为肥猫大作战、数独等学习游戏制作倒计时、答题完成及道具反馈。</p></section>
+        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>把养成状态做成可辨认的行为</h3><p>动物的点击、饥饿、休息和工作分别对应短时反馈或持续动画。建造、食物收获等动作交代任务进展与结果。</p></div><div class="chapter"><h3>用倒计时交代挑战节奏</h3><p>开始前用倒计时让儿童做好准备。判定答题正确后突出结论，随后把视线交还给题面或下一步操作。</p></div><div class="chapter"><h3>为不同角色保留一致的反馈结构</h3><p>同一类型的状态保持相似的时序，不同道具、角色可以用自己的造型表达，便于继续扩展玩法。</p></div></section>
+        <section id="reflection"><h2>项目总结</h2><p>把循环状态和结果反馈分开，既能维持学习乐园的生动感，也能让完成、错误或下一步操作容易被发现。</p></section>
+      </article>
+    </div>
+    <nav class="case-footer" aria-label="继续浏览"><a href="./#learning">返回作品时间线</a><a href="story.html"><span>下一个项目</span>《轰啪啦》二维短片</a></nav>
+  </main>
+  <footer class="footer frame"><span>高地 · GAO DI</span><a href="https://github.com/gaodi-iiiiii" rel="me">GitHub</a><a href="#top">回到顶部</a></footer>
+</body>
+</html>
