@@ -44,21 +44,21 @@ button { font: inherit; }
 .portrait.is-rendered canvas { visibility: visible; }
 .portrait.is-rendered .portrait-still { visibility: hidden; }
 
-.portrait-fireflies { position: absolute; inset: 0 -14%; pointer-events: none; }
+.portrait-fireflies { position: absolute; inset: -5% -25%; pointer-events: none; }
 .portrait-fireflies span {
   position: absolute; left: var(--x); top: var(--y);
   width: 2px; height: 2px; border-radius: 50%;
-  background: #fff3c9; box-shadow: 0 0 5px 1px #ffe59a55;
+  background: #fff6d8; box-shadow: 0 0 6px 1.5px #ffe59a80;
   animation: firefly-drift var(--drift) ease-in-out var(--phase) infinite alternate,
     firefly-twinkle var(--twinkle) ease-in-out var(--phase) infinite;
 }
 .portrait-fireflies span:nth-child(3n + 1) { width: 3px; height: 3px; }
 @keyframes firefly-drift { to { transform: translate(var(--dx), var(--dy)); } }
 @keyframes firefly-twinkle {
-  0%, 100% { opacity: .13; }
-  30% { opacity: .28; }
-  47% { opacity: .72; }
-  72% { opacity: .24; }
+  0%, 100% { opacity: .24; }
+  30% { opacity: .44; }
+  47% { opacity: .95; }
+  72% { opacity: .39; }
 }
 
 .career-points { position: absolute; inset: 0; list-style: none; padding: 0; margin: 0; pointer-events: none; }
@@ -69,12 +69,17 @@ button { font: inherit; }
 .career-point:nth-child(4) { --x: 75%; --y: 64%; }
 .career-point:nth-child(5) { --x: 32%; --y: 83%; }
 .career-trigger { width: 2.75rem; height: 2.75rem; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; pointer-events: auto; }
-.career-trigger span { --halo-strength: .38; position: relative; display: block; width: 1.02rem; height: 1.02rem; border-radius: 50%; background: radial-gradient(circle, rgb(255 255 255 / .8) 0%, rgb(255 255 255 / .58) 34%, #fff4 57%, transparent 76%); filter: blur(.35px); transition: scale .28s var(--move); }
-.career-trigger span::before { content: ''; position: absolute; inset: -.69rem; border-radius: 50%; background: radial-gradient(circle, rgb(255 255 255 / var(--halo-strength)) 0%, #fff2 37%, transparent 74%); filter: blur(.25rem); animation: career-breathe 2s ease infinite; }
-.career-point[data-active] .career-trigger span { --halo-strength: .65; scale: 1.15; }
+.career-trigger span { --halo-strength: .48; position: relative; display: block; width: 1.02rem; height: 1.02rem; border-radius: 50%; background: radial-gradient(circle, rgb(255 255 255 / .8) 0%, rgb(255 255 255 / .58) 34%, #fff4 57%, transparent 76%); filter: blur(.35px); transition: scale .28s var(--move); }
+.career-trigger span::before {
+  content: ''; position: absolute; inset: -1.1rem; border-radius: 50%;
+  pointer-events: none; opacity: .82;
+  background: radial-gradient(circle, rgb(255 255 255 / var(--halo-strength)) 0%, #fff3 38%, rgb(255 255 255 / .075) 58%, transparent 76%);
+  filter: blur(.36rem); animation: career-breathe 2s ease infinite;
+}
+.career-point[data-active] .career-trigger span { --halo-strength: .68; scale: 1.15; }
 @keyframes career-breathe {
-  0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.2); opacity: .7; }
+  0%, 100% { transform: scale(1); opacity: .6; }
+  50% { transform: scale(1.32); opacity: 1; }
 }
 .career-note { position: absolute; z-index: 2; top: 50%; inset-inline-end: calc(100% + .35rem); translate: 0 -50%; width: max-content; max-width: min(15rem, 21vw); text-align: right; opacity: 0; visibility: hidden; transition: opacity .24s ease, visibility 0s .24s; }
 .career-point[data-side="right"] .career-note { inset-inline: calc(100% + .35rem) auto; text-align: left; }
@@ -186,6 +191,7 @@ button { font: inherit; }
   .hero { min-height: max(21rem, calc(100svh - 4.75rem)); }
   .portrait-stage { min-height: 0; padding-block: .45rem 6rem; }
   .portrait { width: min(73%, 22rem); max-width: none; }
+  .portrait-fireflies { inset-inline: -20%; }
   .portrait-fireflies span:nth-child(3n + 2) { display: none; }
   .career-point { position: static; translate: none; }
   .career-point:nth-child(1) { --x: 17%; --y: 22%; }
