@@ -7,44 +7,55 @@ function initPortrait() {
   const drawing = canvas.getContext('2d', { alpha: false });
   if (!drawing) return () => {};
 
-  const tileSize = 400;
-  const columns = 12;
-  const steps = 40;
-  const front = steps;
-  const firstVertical = 2 * steps;
-  const labels = { front: '正视', left: '向左看', right: '向右看', up: '向上看', down: '向下看' };
-  const arrows = { ArrowLeft: [-1], ArrowRight: [1], ArrowUp: [-1, 'vertical'], ArrowDown: [1, 'vertical'] };
+  const tileSize = 480;
+  const columns = 10;
+  const frameDuration = 1000 / 60;
+  const tileRange = (first, last) => Array.from({ length: last - first + 1 }, (_, i) => first + i);
+  const center = { path: [0], minimum: 0 };
+  // Tile ranges are original frames from the 60 fps clip. The opening
+  // movement is shared, and the original look-up follows the look-right.
+  const opening = tileRange(0, 13);
+  const right = [...opening, ...tileRange(32, 48)];
+  const tracks = {
+    front: center,
+    left: { path: [...opening, ...tileRange(14, 31)], minimum: 23, label: '向左看' },
+    right: { path: right, minimum: 24, label: '向右看' },
+    up: { path: [...right, ...tileRange(49, 71)], minimum: 46, label: '向上看' },
+    down: { path: [0, ...tileRange(72, 100)], minimum: 26, label: '向下看' },
+  };
+  const facing = new Map();
+  for (const { path, minimum, label } of Object.values(tracks)) {
+    if (label) for (const tile of path.slice(minimum)) facing.set(tile, label);
+  }
+
+  const arrows = { ArrowLeft: 'left', ArrowRight: 'right', ArrowUp: 'up', ArrowDown: 'down' };
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const frames = new Image();
   const hero = portrait.closest('.hero');
-  let position = 0;
-  let target = 0;
-  let axis = 'horizontal';
-  let targetAxis = 'horizontal';
-  let facing = 'front';
-  let displayedTile = -1;
+  let trail = [0];
+  let goal = center.path;
+  let goalDepth = 0;
+  let preferredAxis = 'horizontal';
   let animationFrame = 0;
-  let lastTick = 0;
+  let nextFrameTime = 0;
+  let shown = -1;
+  let label = '正视';
   let pointer = null;
   let touchId = null;
   let ready = false;
-  let careerGaze = 0;
+  let careerGaze = null;
 
   function drawPose() {
-    const horizontal = axis === 'horizontal';
-    const step = Math.round(position * steps);
-    let tile = front + step;
-    if (!horizontal && step) tile = firstVertical + (step > 0 ? steps : 0) + Math.abs(step);
-    if (tile === displayedTile) return;
+    const tile = trail.at(-1);
+    if (tile === shown) return;
     drawing.drawImage(frames, tile % columns * tileSize, Math.floor(tile / columns) * tileSize,
       tileSize, tileSize, 0, 0, canvas.width, canvas.height);
-    displayedTile = tile;
+    shown = tile;
 
-    const nextFacing = Math.abs(step) <= 1 ? 'front'
-      : horizontal ? (position < 0 ? 'left' : 'right') : (position < 0 ? 'up' : 'down');
-    if (facing !== nextFacing) {
-      portraitMedia.setAttribute('aria-label', `3D 汉堡小人，${labels[nextFacing]}`);
-      facing = nextFacing;
+    const nextLabel = facing.get(tile) ?? '正视';
+    if (label !== nextLabel) {
+      portraitMedia.setAttribute('aria-label', `3D 汉堡小人，${nextLabel}`);
+      label = nextLabel;
     }
   }
 
@@ -52,39 +63,58 @@ function initPortrait() {
     if (!animationFrame) animationFrame = requestAnimationFrame(render);
   }
 
+  function setGoal(direction, strength = 1) {
+    const { path, minimum } = tracks[direction];
+    goal = path;
+    goalDepth = minimum + Math.round(strength * (path.length - 1 - minimum));
+  }
+
+  function pointAt([x, y]) {
+    const bounds = portraitMedia.getBoundingClientRect();
+    const horizontal = (x - bounds.left - bounds.width / 2) / Math.max(1, bounds.width * .55);
+    const vertical = (y - bounds.top - bounds.height / 2) / Math.max(1, bounds.height * .55);
+    const advantage = Math.abs(horizontal) - Math.abs(vertical);
+    if (advantage > .12) preferredAxis = 'horizontal';
+    if (advantage < -.12) preferredAxis = 'vertical';
+
+    const across = preferredAxis === 'horizontal';
+    const value = across ? horizontal : vertical;
+    const deadZone = .13;
+    if (Math.abs(value) <= deadZone) {
+      setGoal('front');
+      return;
+    }
+    const direction = across ? (value < 0 ? 'left' : 'right') : (value < 0 ? 'up' : 'down');
+    const strength = Math.min(1, (Math.abs(value) - deadZone) / (1 - deadZone));
+    setGoal(direction, strength);
+  }
+
   function render(time) {
     animationFrame = 0;
     if (pointer) {
-      const bounds = portraitMedia.getBoundingClientRect();
-      const x = (pointer[0] - bounds.left - bounds.width / 2) / Math.max(1, bounds.width * .55);
-      const y = (pointer[1] - bounds.top - bounds.height / 2) / Math.max(1, bounds.height * .55);
-      const advantage = Math.abs(x) - Math.abs(y);
-      if (advantage > .12) targetAxis = 'horizontal';
-      if (advantage < -.12) targetAxis = 'vertical';
-      target = Math.max(-1, Math.min(1, targetAxis === 'horizontal' ? x : y));
+      pointAt(pointer);
       pointer = null;
     }
 
-    // Reverse on the current track. Cross its center frame to change axes.
-    const instant = reducedMotion.matches;
-    if (position === 0 || instant) axis = targetAxis;
-    const goal = axis === targetAxis ? target : 0;
-    const delta = lastTick ? Math.min(time - lastTick, 32) : 16;
-    const difference = goal - position;
-    if (instant || Math.abs(difference) < .002) {
-      position = goal;
-    } else {
-      const travel = Math.min(Math.abs(difference) * (1 - Math.exp(-delta / 34)), delta * .0058);
-      position += Math.sign(difference) * travel;
+    if (trail.at(-1) !== goal[goalDepth]) {
+      if (reducedMotion.matches) {
+        trail = goal.slice(0, goalDepth + 1);
+        drawPose();
+      } else if (time + 0.8 >= nextFrameTime) {
+        const depth = trail.length - 1;
+        // Pop the frames already shown when reversing. Continue forward at
+        // the last shared frame when changing from one look to another.
+        if (depth < goalDepth && trail[depth] === goal[depth]) trail.push(goal[depth + 1]);
+        else trail.pop();
+        drawPose();
+        nextFrameTime = nextFrameTime
+          ? Math.max(nextFrameTime + frameDuration, time + frameDuration / 2)
+          : time + frameDuration;
+      }
     }
-    drawPose();
 
-    if (axis !== targetAxis || position !== goal) {
-      lastTick = time;
-      queuePose();
-    } else {
-      lastTick = 0;
-    }
+    if (trail.at(-1) !== goal[goalDepth]) queuePose();
+    else nextFrameTime = 0;
   }
 
   function lookAt(event) {
@@ -93,10 +123,9 @@ function initPortrait() {
     queuePose();
   }
 
-  function aim(value, nextAxis = 'horizontal') {
+  function aim(direction) {
     pointer = null;
-    target = value;
-    targetAxis = nextAxis;
+    setGoal(direction);
     queuePose();
   }
 
@@ -112,7 +141,7 @@ function initPortrait() {
       if (event.pointerType === 'mouse' || event.pointerType === 'pen' || event.pointerId === touchId) lookAt(event);
     });
     hero.addEventListener('pointerleave', event => {
-      if (event.pointerType !== 'touch' && !careerGaze) aim(0);
+      if (event.pointerType !== 'touch' && !careerGaze) aim('front');
     });
     portraitMedia.addEventListener('pointerdown', event => {
       if (event.pointerType === 'touch') {
@@ -125,22 +154,22 @@ function initPortrait() {
     portraitMedia.addEventListener('lostpointercapture', event => {
       if (event.pointerId !== touchId) return;
       touchId = null;
-      if (!careerGaze) aim(0);
+      if (!careerGaze) aim('front');
     });
     portrait.addEventListener('keydown', event => {
-      const point = arrows[event.key] ?? (event.key === 'Home' || event.key === 'Escape' ? [0] : null);
-      if (!point) return;
+      const direction = arrows[event.key] ?? (event.key === 'Home' || event.key === 'Escape' ? 'front' : null);
+      if (!direction) return;
       event.preventDefault();
-      aim(...point);
+      aim(direction);
     });
     portrait.addEventListener('blur', () => {
-      if (!careerGaze) aim(0);
+      if (!careerGaze) aim('front');
     });
   }).catch(() => {});
 
   return function lookAtCareer(side) {
-    careerGaze = { left: -1, right: 1 }[side] ?? 0;
-    if (ready) aim(careerGaze);
+    careerGaze = side ?? null;
+    if (ready) aim(careerGaze ?? 'front');
   };
 }
 
