@@ -32,10 +32,12 @@
             <button type="button" data-intro="practice" aria-pressed="false">方法</button>
           </div>
         </div>
-        <figure class="portrait" id="portrait" data-mode="now">
-          <div class="portrait-fallback" aria-hidden="true"></div>
-          <canvas id="portrait-canvas" aria-hidden="true"></canvas>
-          <figcaption><span class="live-dot" aria-hidden="true"></span><span id="portrait-label">交互肖像 · 随指针转向</span></figcaption>
+        <figure class="portrait" id="portrait" aria-describedby="portrait-label">
+          <div class="portrait-media" role="img" aria-label="3D 汉堡小人，正视">
+            <img class="portrait-still" src="hero-burger-poster.webp" width="640" height="640" alt="" fetchpriority="high">
+            <canvas id="portrait-canvas" width="640" height="640" data-frames="hero-burger-poses.webp" aria-hidden="true"></canvas>
+          </div>
+          <figcaption id="portrait-label"><span class="live-dot" aria-hidden="true"></span><span class="portrait-desktop-hint">移动鼠标或按方向键</span><span class="portrait-touch-hint">拖动小人，看它转向</span></figcaption>
         </figure>
       </div>
       <div class="hero-footer"><a href="#work">浏览作品时间线 <span aria-hidden="true"></span></a><span>SELECTED WORK / 2016—2026</span></div>
