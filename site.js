@@ -8,8 +8,9 @@ function initPortrait() {
   if (!drawing) return () => {};
 
   const tileSize = 480;
-  const columns = 10;
+  const firstTransitionTile = 101;
   const frameDuration = 1000 / 60;
+  const centerDwell = 65;
   const tileRange = (first, last) => Array.from({ length: last - first + 1 }, (_, i) => first + i);
   const center = { path: [0], minimum: 0 };
   // Tile ranges are original frames from the 60 fps clip. The opening
@@ -27,18 +28,48 @@ function initPortrait() {
   for (const { path, minimum, label } of Object.values(tracks)) {
     if (label) for (const tile of path.slice(minimum)) facing.set(tile, label);
   }
+  const connections = [];
+
+  function connect(path) {
+    for (let i = 1; i < path.length; i++) {
+      const before = path[i - 1];
+      const after = path[i];
+      (connections[before] ??= new Set()).add(after);
+      (connections[after] ??= new Set()).add(before);
+    }
+  }
+
+  for (const { path } of Object.values(tracks)) connect(path);
+
+  function pathTo(from, to) {
+    const queue = [from];
+    const previous = new Map([[from, null]]);
+    for (const current of queue) {
+      if (current === to) break;
+      for (const next of connections[current]) {
+        if (previous.has(next)) continue;
+        previous.set(next, current);
+        queue.push(next);
+      }
+    }
+    const path = [];
+    for (let current = to; current !== from; current = previous.get(current)) path.push(current);
+    return path.reverse();
+  }
 
   const arrows = { ArrowLeft: 'left', ArrowRight: 'right', ArrowUp: 'up', ArrowDown: 'down' };
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const frames = new Image();
+  const transitions = new Image();
   const hero = portrait.closest('.hero');
-  let trail = [0];
-  let goal = center.path;
-  let goalDepth = 0;
+  let current = 0;
+  let goal = 0;
+  let route = [];
+  let routePosition = 0;
   let preferredAxis = 'horizontal';
   let animationFrame = 0;
   let nextFrameTime = 0;
-  let shown = -1;
+  let centerTime = 0;
   let label = '正视';
   let pointer = null;
   let touchId = null;
@@ -46,13 +77,14 @@ function initPortrait() {
   let careerGaze = null;
 
   function drawPose() {
-    const tile = trail.at(-1);
-    if (tile === shown) return;
-    drawing.drawImage(frames, tile % columns * tileSize, Math.floor(tile / columns) * tileSize,
+    const isTransition = current >= firstTransitionTile;
+    const atlas = isTransition ? transitions : frames;
+    const columns = isTransition ? 8 : 10;
+    const tile = isTransition ? current - firstTransitionTile : current;
+    drawing.drawImage(atlas, tile % columns * tileSize, Math.floor(tile / columns) * tileSize,
       tileSize, tileSize, 0, 0, canvas.width, canvas.height);
-    shown = tile;
 
-    const nextLabel = facing.get(tile) ?? '正视';
+    const nextLabel = facing.get(current) ?? '正视';
     if (label !== nextLabel) {
       portraitMedia.setAttribute('aria-label', `3D 汉堡小人，${nextLabel}`);
       label = nextLabel;
@@ -65,11 +97,15 @@ function initPortrait() {
 
   function setGoal(direction, strength = 1) {
     const { path, minimum } = tracks[direction];
-    goal = path;
-    goalDepth = minimum + Math.round(strength * (path.length - 1 - minimum));
+    const depth = minimum + Math.round(strength * (path.length - 1 - minimum));
+    const target = path[depth];
+    if (target === goal) return;
+    goal = target;
+    route = pathTo(current, goal);
+    routePosition = 0;
   }
 
-  function pointAt([x, y]) {
+  function pointAt([x, y], time) {
     const bounds = portraitMedia.getBoundingClientRect();
     const horizontal = (x - bounds.left - bounds.width / 2) / Math.max(1, bounds.width * .55);
     const vertical = (y - bounds.top - bounds.height / 2) / Math.max(1, bounds.height * .55);
@@ -81,9 +117,10 @@ function initPortrait() {
     const value = across ? horizontal : vertical;
     const deadZone = .13;
     if (Math.abs(value) <= deadZone) {
-      setGoal('front');
+      if (goal !== 0 && !centerTime) centerTime = time + centerDwell;
       return;
     }
+    centerTime = 0;
     const direction = across ? (value < 0 ? 'left' : 'right') : (value < 0 ? 'up' : 'down');
     const strength = Math.min(1, (Math.abs(value) - deadZone) / (1 - deadZone));
     setGoal(direction, strength);
@@ -92,20 +129,20 @@ function initPortrait() {
   function render(time) {
     animationFrame = 0;
     if (pointer) {
-      pointAt(pointer);
+      pointAt(pointer, time);
       pointer = null;
     }
+    if (centerTime && time >= centerTime) {
+      centerTime = 0;
+      setGoal('front');
+    }
 
-    if (trail.at(-1) !== goal[goalDepth]) {
+    if (current !== goal) {
       if (reducedMotion.matches) {
-        trail = goal.slice(0, goalDepth + 1);
+        current = goal;
         drawPose();
       } else if (time + 0.8 >= nextFrameTime) {
-        const depth = trail.length - 1;
-        // Pop the frames already shown when reversing. Continue forward at
-        // the last shared frame when changing from one look to another.
-        if (depth < goalDepth && trail[depth] === goal[depth]) trail.push(goal[depth + 1]);
-        else trail.pop();
+        current = route[routePosition++];
         drawPose();
         nextFrameTime = nextFrameTime
           ? Math.max(nextFrameTime + frameDuration, time + frameDuration / 2)
@@ -113,8 +150,8 @@ function initPortrait() {
       }
     }
 
-    if (trail.at(-1) !== goal[goalDepth]) queuePose();
-    else nextFrameTime = 0;
+    if (current === goal) nextFrameTime = 0;
+    if (current !== goal || centerTime) queuePose();
   }
 
   function lookAt(event) {
@@ -125,12 +162,22 @@ function initPortrait() {
 
   function aim(direction) {
     pointer = null;
+    centerTime = 0;
     setGoal(direction);
     queuePose();
   }
 
   frames.src = canvas.dataset.frames;
-  frames.decode().then(() => {
+  transitions.src = canvas.dataset.transitions;
+  Promise.all([frames.decode(), transitions.decode().then(() => true, () => false)]).then(([, hasTransitions]) => {
+    if (hasTransitions) {
+      // Direct looks use the matching transition in the original video.
+      connect([31, ...tileRange(101, 113), 32]);
+      connect([71, ...tileRange(114, 152), 100]);
+      for (const tile of tileRange(101, 107)) facing.set(tile, '向左看');
+      for (const tile of tileRange(114, 127)) facing.set(tile, '向上看');
+      for (const tile of tileRange(144, 152)) facing.set(tile, '向下看');
+    }
     ready = true;
     drawPose();
     portrait.classList.add('is-rendered');
