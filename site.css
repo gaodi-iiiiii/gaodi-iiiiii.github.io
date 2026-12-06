@@ -44,6 +44,23 @@ button { font: inherit; }
 .portrait.is-rendered canvas { visibility: visible; }
 .portrait.is-rendered .portrait-still { visibility: hidden; }
 
+.portrait-fireflies { position: absolute; inset: 0 -14%; pointer-events: none; }
+.portrait-fireflies span {
+  position: absolute; left: var(--x); top: var(--y);
+  width: 2px; height: 2px; border-radius: 50%;
+  background: #fff3c9; box-shadow: 0 0 5px 1px #ffe59a55;
+  animation: firefly-drift var(--drift) ease-in-out var(--phase) infinite alternate,
+    firefly-twinkle var(--twinkle) ease-in-out var(--phase) infinite;
+}
+.portrait-fireflies span:nth-child(3n + 1) { width: 3px; height: 3px; }
+@keyframes firefly-drift { to { transform: translate(var(--dx), var(--dy)); } }
+@keyframes firefly-twinkle {
+  0%, 100% { opacity: .13; }
+  30% { opacity: .28; }
+  47% { opacity: .72; }
+  72% { opacity: .24; }
+}
+
 .career-points { position: absolute; inset: 0; list-style: none; padding: 0; margin: 0; pointer-events: none; }
 .career-point { position: absolute; inset: var(--y) auto auto var(--x); translate: -50% -50%; }
 .career-point:nth-child(1) { --x: 30%; --y: 30%; }
@@ -52,7 +69,7 @@ button { font: inherit; }
 .career-point:nth-child(4) { --x: 75%; --y: 64%; }
 .career-point:nth-child(5) { --x: 32%; --y: 83%; }
 .career-trigger { width: 2.75rem; height: 2.75rem; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; pointer-events: auto; }
-.career-trigger span { --halo-strength: .38; position: relative; display: block; width: .51rem; height: .51rem; border-radius: 50%; background: radial-gradient(circle, #fffe 0%, #fffb 34%, #fff4 57%, transparent 76%); filter: blur(.35px); transition: scale .28s var(--move); }
+.career-trigger span { --halo-strength: .38; position: relative; display: block; width: 1.02rem; height: 1.02rem; border-radius: 50%; background: radial-gradient(circle, rgb(255 255 255 / .8) 0%, rgb(255 255 255 / .58) 34%, #fff4 57%, transparent 76%); filter: blur(.35px); transition: scale .28s var(--move); }
 .career-trigger span::before { content: ''; position: absolute; inset: -.69rem; border-radius: 50%; background: radial-gradient(circle, rgb(255 255 255 / var(--halo-strength)) 0%, #fff2 37%, transparent 74%); filter: blur(.25rem); animation: career-breathe 2s ease infinite; }
 .career-point[data-active] .career-trigger span { --halo-strength: .65; scale: 1.15; }
 @keyframes career-breathe {
@@ -169,6 +186,7 @@ button { font: inherit; }
   .hero { min-height: max(21rem, calc(100svh - 4.75rem)); }
   .portrait-stage { min-height: 0; padding-block: .45rem 6rem; }
   .portrait { width: min(73%, 22rem); max-width: none; }
+  .portrait-fireflies span:nth-child(3n + 2) { display: none; }
   .career-point { position: static; translate: none; }
   .career-point:nth-child(1) { --x: 17%; --y: 22%; }
   .career-point:nth-child(2) { --x: 82%; --y: 25%; }
@@ -198,4 +216,5 @@ button { font: inherit; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .01ms !important; }
   .career-trigger span::before { animation: none; }
+  .portrait-fireflies { display: none; }
 }
