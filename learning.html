@@ -4,33 +4,552 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#000000">
-  <meta name="description" content="用游戏角色、倒计时和奖励呈现学习状态。高地的交互动效设计案例。">
+  <meta name="description" content="知识乐园与学习游戏动效档案，展示挑战提示、数独正确反馈和动物进食动画。">
   <title>知识乐园与学习游戏 — 高地 Gao Di</title>
   <link rel="icon" href='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%225%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23dbf69f%22/%3E%3C/svg%3E'>
-  <link rel="stylesheet" href="site.css">
-  <script src="demos.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=14">
+  <script src="demos.js?v=14" defer></script>
 </head>
 <body class="case-page" id="top">
   <a class="skip" href="#case-story">跳到项目介绍</a>
   <header class="masthead frame">
     <a class="wordmark" href="./" aria-label="高地，回到首页">GAO DI<span>.</span></a>
-    <nav aria-label="主导航"><a href="./#learning">返回作品时间线</a></nav>
+    <nav aria-label="主导航"><a href="#materials">项目素材</a><a href="./#learning">返回作品</a></nav>
   </header>
   <main class="frame case-main">
-    <header class="case-header"><p class="eyebrow"><time datetime="2019">2019</time><span aria-hidden="true"> / </span>学习游戏</p><h1>知识乐园与学习游戏</h1><p class="case-deck">用游戏角色、倒计时和奖励呈现学习状态</p><p class="case-scope">知识乐园、肥猫大作战及数独动效</p></header>
-    <div class="case-cover"><div class="cover learning-image" style="--cover-name: cover-learning"><img src="cat.webp" fetchpriority="high" alt="数独游戏中的完成反馈"></div><a class="jump-play" href="#play">观看作品</a></div>
-    <section class="case-media" id="play" aria-labelledby="media-title"><div class="case-media-heading"><h2 id="media-title">作品播放</h2><div class="media-options" aria-label="选择片段"><button type="button" aria-controls="clip-0" data-clip="0" aria-pressed="true">肥猫大作战倒计时</button><button type="button" aria-controls="clip-1" data-clip="1" aria-pressed="false">数独正确反馈</button><button type="button" aria-controls="clip-2" data-clip="2" aria-pressed="false">知识乐园动物反馈</button></div></div><div data-playlist><figure class="clip" id="clip-0" data-panel="0"><div class="player-stage"><video controls playsinline preload="metadata" aria-label="肥猫大作战倒计时" poster="cat.webp"><source src="learning-countdown.mp4" type="video/mp4"><a href="learning-countdown.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放肥猫大作战倒计时" hidden></button></div><figcaption>原始作品 · 进入挑战前的节奏提示</figcaption></figure>
-<figure class="clip" id="clip-1" data-panel="1"><div class="player-stage"><video controls playsinline preload="none" aria-label="数独正确反馈" poster="cat.webp"><source src="learning-answer.mp4" type="video/mp4"><a href="learning-answer.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放数独正确反馈" hidden></button></div><figcaption>原始作品 · 回答正确时的结算提示</figcaption></figure>
-<figure class="clip" id="clip-2" data-panel="2"><div class="player-stage"><video controls playsinline preload="none" aria-label="知识乐园动物反馈" poster="cat.webp"><source src="learning-farm.mp4" type="video/mp4"><a href="learning-farm.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放知识乐园动物反馈" hidden></button></div><figcaption>原始作品 · 点击动物的动作反馈</figcaption></figure></div></section>
+    <header class="case-header"><p class="eyebrow"><time datetime="2019">2019</time><span aria-hidden="true"> / </span>学习游戏</p><h1>知识乐园与学习游戏</h1><p class="case-deck">为挑战、答题结果与动物行为设计反馈</p><p class="case-scope">学习游戏中的提示、结果反馈与角色动画</p></header>
+    <section class="case-media" id="play" aria-label="作品播放"><div data-playlist style="--cover-name: cover-learning"><figure class="clip" id="clip-0" data-panel="0"><div class="player-stage"><video controls playsinline preload="metadata" aria-label="挑战数字提示"><source src="learning-countdown.mp4" type="video/mp4"><a href="learning-countdown.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放挑战数字提示" hidden></button></div><figcaption>倒计时样例中的单段数字动画：以出现和强调建立挑战提示。</figcaption></figure>
+<figure class="clip" id="clip-1" data-panel="1"><div class="player-stage"><video controls playsinline preload="none" aria-label="数独正确反馈"><source src="learning-answer.mp4" type="video/mp4"><a href="learning-answer.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放数独正确反馈" hidden></button></div><figcaption>数独结果演示：正确提示与局部装饰在题面上方呈现。</figcaption></figure>
+<figure class="clip" id="clip-2" data-panel="2"><div class="player-stage"><video controls playsinline preload="none" aria-label="动物进食动画"><source src="learning-farm.mp4" type="video/mp4"><a href="learning-farm.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放动物进食动画" hidden></button></div><figcaption>动物行为演示：食盆与角色动作共同呈现进食过程。</figcaption></figure></div><div class="media-options" aria-label="选择片段" hidden><button type="button" aria-controls="clip-0" data-clip="0" aria-pressed="true">挑战数字提示</button><button type="button" aria-controls="clip-1" data-clip="1" aria-pressed="false">数独正确反馈</button><button type="button" aria-controls="clip-2" data-clip="2" aria-pressed="false">动物进食动画</button></div></section>
     <div class="case-layout" id="case-story">
       <nav class="case-nav" aria-label="项目章节"><a href="#background">项目背景</a><a href="#role">我的职责</a><a href="#design">设计内容</a><a href="#reflection">项目总结</a></nav>
       <article class="case-story">
-        <section id="background"><h2>项目背景</h2><p>学习玩法需要把正在做什么、是否完成和下一步可以做什么交代给儿童。养成场景还有长时间存在的动物状态，需要用较轻的循环表现。</p></section>
-        <section id="role"><h2>我的职责</h2><p>我为知识乐园制作动物角色、等待与收获等反馈，也为肥猫大作战、数独等学习游戏制作倒计时、答题完成及道具反馈。</p></section>
-        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>把养成状态做成可辨认的行为</h3><p>动物的点击、饥饿、休息和工作分别对应短时反馈或持续动画。建造、食物收获等动作交代任务进展与结果。</p></div><div class="chapter"><h3>用倒计时交代挑战节奏</h3><p>开始前用倒计时让儿童做好准备。判定答题正确后突出结论，随后把视线交还给题面或下一步操作。</p></div><div class="chapter"><h3>为不同角色保留一致的反馈结构</h3><p>同一类型的状态保持相似的时序，不同道具、角色可以用自己的造型表达，便于继续扩展玩法。</p></div></section>
-        <section id="reflection"><h2>项目总结</h2><p>把循环状态和结果反馈分开，既能维持学习乐园的生动感，也能让完成、错误或下一步操作容易被发现。</p></section>
+        <section id="background"><h2>项目背景</h2><p>学习游戏既包含挑战提示和答题结果，也包含动物养成等持续情境。这些内容的共同要求是让儿童察觉变化，但反馈方式并不相同。</p><p>挑战提示需要建立准备节奏，正确反馈需要确认结果，动物行为则需要通过连续动作交代过程。项目需要围绕不同任务组织文字、角色和道具的变化。</p></section>
+        <section id="role"><h2>我的职责</h2><p>我参与知识乐园的动物角色与状态反馈制作，并为肥猫大作战、数独等学习游戏制作倒计时、答题完成及道具相关动效。</p></section>
+        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>用清楚的视觉节拍呈现挑战提示</h3><p>数字提示通过出现、强调和减弱形成短时节奏，使用户注意到挑战相关信息。数字本身承担主要含义，光效和装饰用于强化出现时刻。</p><p>背景题面保持可见，使提示与学习任务处于同一语境中。需要控制遮挡范围和表现强度，让儿童获得提示后仍能辨认即将操作的内容。</p><p>当前展示的是倒计时中的单个数字动画，重点在于这一段反馈的视觉节拍，不将它描述为完整倒计时流程。</p></div><div class="chapter"><h3>让结果文字主导答题反馈</h3><p>数独正确反馈直接以结果文字确认结论，再用局部装饰强化这一信息。题面继续保留，使反馈与刚才完成的操作保持关联。</p><p>设计需要安排注意力的进入与返回：结果出现时足够明确，强调结束后，用户可以重新关注题面和后续操作。</p><p>因此，文字的可读性、装饰的范围及反馈持续方式需要共同考虑，避免结果提示演变为与学习内容脱离的独立演出。</p></div><div class="chapter"><h3>用角色与道具共同交代养成行为</h3><p>动物进食片段通过食盆出现、角色低头、进食动作和姿态恢复组成完整过程。道具说明正在发生的事件，角色动作表达过程中的变化。</p><p>这类动画需要保持主体识别和动作连贯。动作开始前的稳定姿态、过程中的重心变化及结束后的回收共同决定行为是否自然，也影响后续状态能否顺利衔接。</p><p>当前视频未显示触发操作，因此只将其描述为进食行为，不补写点击触发或其他业务规则。</p></div></section>
+        <section id="reflection"><h2>项目总结</h2><p>本项目体现了不同反馈任务对应不同动画组织方式的思考：提示强调节拍，结果强调结论，角色行为强调过程与连续性。</p></section>
       </article>
     </div>
+    <section class="case-materials" id="materials" aria-labelledby="materials-title">
+    <div class="case-media-heading"><h2 id="materials-title">项目素材</h2><a href="archive.html#learning">查看项目图档</a></div>
+    <details class="asset-group"><summary>学习游戏场景 <span>3</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-d769c703a12ac84e.bin" data-offset="16422755" data-length="559183" data-type="image/gif">
+        <div class="asset-preview"><img alt="gifhome 1406x750 1s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1406x750 1s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d769c703a12ac84e.bin" data-offset="16981938" data-length="180008" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 1406x750 2s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1406x750 2s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="0" data-length="3798394" data-type="image/webp">
+        <div class="asset-preview"><img alt="故事开始" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>故事开始</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>数独 <span>46</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="3798394" data-length="318042" data-type="image/webp">
+        <div class="asset-preview"><img alt="MVP" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>MVP</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="4270304" data-length="385405" data-type="image/gif">
+        <div class="asset-preview"><img alt="1-修复" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>1-修复</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="4655709" data-length="419394" data-type="image/gif">
+        <div class="asset-preview"><img alt="1-完成" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>1-完成</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="5075103" data-length="494821" data-type="image/gif">
+        <div class="asset-preview"><img alt="1-攻击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>1-攻击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="5569924" data-length="375146" data-type="image/gif">
+        <div class="asset-preview"><img alt="1-静止" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>1-静止</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="5945070" data-length="626037" data-type="image/gif">
+        <div class="asset-preview"><img alt="10-修复" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>10-修复</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="6571107" data-length="471909" data-type="image/gif">
+        <div class="asset-preview"><img alt="10-完成" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>10-完成</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="7043016" data-length="701865" data-type="image/gif">
+        <div class="asset-preview"><img alt="10-攻击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>10-攻击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="7744881" data-length="537933" data-type="image/gif">
+        <div class="asset-preview"><img alt="10-静止" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>10-静止</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="8282814" data-length="309246" data-type="image/gif">
+        <div class="asset-preview"><img alt="2-修复" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>2-修复</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="8592060" data-length="186460" data-type="image/gif">
+        <div class="asset-preview"><img alt="2-完成" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>2-完成</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="8778520" data-length="435272" data-type="image/gif">
+        <div class="asset-preview"><img alt="2-攻击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>2-攻击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="9213792" data-length="308455" data-type="image/gif">
+        <div class="asset-preview"><img alt="2-静止" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>2-静止</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="9522247" data-length="260658" data-type="image/gif">
+        <div class="asset-preview"><img alt="3-修复" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>3-修复</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="9782905" data-length="322457" data-type="image/gif">
+        <div class="asset-preview"><img alt="3-完成" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>3-完成</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="10105362" data-length="381890" data-type="image/gif">
+        <div class="asset-preview"><img alt="3-攻击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>3-攻击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="10487252" data-length="299071" data-type="image/gif">
+        <div class="asset-preview"><img alt="3-静止" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>3-静止</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="10786323" data-length="320181" data-type="image/gif">
+        <div class="asset-preview"><img alt="4-修复" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>4-修复</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="11106504" data-length="314563" data-type="image/gif">
+        <div class="asset-preview"><img alt="4-完成" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>4-完成</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="11421067" data-length="438935" data-type="image/gif">
+        <div class="asset-preview"><img alt="4-攻击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>4-攻击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="11860002" data-length="320233" data-type="image/gif">
+        <div class="asset-preview"><img alt="4-静止" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>4-静止</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="12180235" data-length="486861" data-type="image/gif">
+        <div class="asset-preview"><img alt="5-修复" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>5-修复</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="12667096" data-length="450559" data-type="image/gif">
+        <div class="asset-preview"><img alt="5-完成" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>5-完成</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="13117655" data-length="661942" data-type="image/gif">
+        <div class="asset-preview"><img alt="5-攻击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>5-攻击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="13779597" data-length="478062" data-type="image/gif">
+        <div class="asset-preview"><img alt="5-静止" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>5-静止</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="14257659" data-length="466937" data-type="image/gif">
+        <div class="asset-preview"><img alt="6-修复" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>6-修复</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="14724596" data-length="466937" data-type="image/gif">
+        <div class="asset-preview"><img alt="6-完成" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>6-完成</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="15191533" data-length="466937" data-type="image/gif">
+        <div class="asset-preview"><img alt="6-攻击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>6-攻击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="15658470" data-length="466937" data-type="image/gif">
+        <div class="asset-preview"><img alt="6-静止" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>6-静止</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="16125407" data-length="287492" data-type="image/gif">
+        <div class="asset-preview"><img alt="7-修复" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>7-修复</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="16412899" data-length="135414" data-type="image/gif">
+        <div class="asset-preview"><img alt="7-完成" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>7-完成</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="16548313" data-length="412409" data-type="image/gif">
+        <div class="asset-preview"><img alt="7-攻击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>7-攻击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="16960722" data-length="292504" data-type="image/gif">
+        <div class="asset-preview"><img alt="7-静止" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>7-静止</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="17253226" data-length="426897" data-type="image/gif">
+        <div class="asset-preview"><img alt="8-修复" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>8-修复</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="17680123" data-length="457035" data-type="image/gif">
+        <div class="asset-preview"><img alt="8-完成" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>8-完成</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-312a7198b76d58e8.bin" data-offset="18137158" data-length="591453" data-type="image/gif">
+        <div class="asset-preview"><img alt="8-攻击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>8-攻击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="0" data-length="463099" data-type="image/gif">
+        <div class="asset-preview"><img alt="8-静止" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>8-静止</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="463099" data-length="386987" data-type="image/gif">
+        <div class="asset-preview"><img alt="9-修复" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>9-修复</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="850086" data-length="278430" data-type="image/gif">
+        <div class="asset-preview"><img alt="9-完成" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>9-完成</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="1128516" data-length="551509" data-type="image/gif">
+        <div class="asset-preview"><img alt="9-攻击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>9-攻击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="1680025" data-length="367777" data-type="image/gif">
+        <div class="asset-preview"><img alt="9-静止" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>9-静止</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="2087602" data-length="221336" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 1920x1080 1s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1920x1080 1s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="2308938" data-length="983920" data-type="image/webp">
+        <div class="asset-preview"><img alt="修复完成" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>修复完成</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="3292858" data-length="96065" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="完全正确" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>完全正确</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="3388923" data-length="1115686" data-type="image/webp">
+        <div class="asset-preview"><img alt="维修中" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>维修中</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="4542931" data-length="1121248" data-type="image/webp">
+        <div class="asset-preview"><img alt="道具" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>道具</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>知识乐园 <span>73</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="5664179" data-length="397860" data-type="image/webp">
+        <div class="asset-preview"><img alt="养羊 · 点击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养羊 · 点击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="6062039" data-length="720696" data-type="image/webp">
+        <div class="asset-preview"><img alt="养羊 · 饥饿" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养羊 · 饥饿</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="6782735" data-length="531168" data-type="image/webp">
+        <div class="asset-preview"><img alt="养羊 · 休息" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养羊 · 休息</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="7313903" data-length="474034" data-type="image/webp">
+        <div class="asset-preview"><img alt="养羊 · 工作" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养羊 · 工作</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="7787937" data-length="473162" data-type="image/gif">
+        <div class="asset-preview"><img alt="养鸡 · 点击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养鸡 · 点击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="8261099" data-length="270636" data-type="image/gif">
+        <div class="asset-preview"><img alt="养鸡 · 饥饿" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养鸡 · 饥饿</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="8531735" data-length="454598" data-type="image/webp">
+        <div class="asset-preview"><img alt="养鸡 · 休息" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养鸡 · 休息</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="8986333" data-length="338904" data-type="image/webp">
+        <div class="asset-preview"><img alt="养鸡 · 工作" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养鸡 · 工作</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="9325237" data-length="2523228" data-type="image/webp">
+        <div class="asset-preview"><img alt="loading吃西瓜 2的副本" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>loading吃西瓜 2的副本</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="11848465" data-length="786902" data-type="image/webp">
+        <div class="asset-preview"><img alt="养牛 · 点击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养牛 · 点击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="12635367" data-length="434144" data-type="image/webp">
+        <div class="asset-preview"><img alt="养牛 · 饥饿" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养牛 · 饥饿</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="13069511" data-length="662024" data-type="image/webp">
+        <div class="asset-preview"><img alt="养牛 · 休息" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养牛 · 休息</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="13731535" data-length="496074" data-type="image/gif">
+        <div class="asset-preview"><img alt="养牛 · 工作" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养牛 · 工作</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="14227609" data-length="1140898" data-type="image/webp">
+        <div class="asset-preview"><img alt="养猪 · 点击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养猪 · 点击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="15368507" data-length="697426" data-type="image/webp">
+        <div class="asset-preview"><img alt="养猪 · 饥饿" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养猪 · 饥饿</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="16065933" data-length="697426" data-type="image/webp">
+        <div class="asset-preview"><img alt="养猪 · 休息" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养猪 · 休息</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="16763359" data-length="697426" data-type="image/webp">
+        <div class="asset-preview"><img alt="养猪 · 工作" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养猪 · 工作</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="17460785" data-length="402740" data-type="image/webp">
+        <div class="asset-preview"><img alt="养羊 · 点击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养羊 · 点击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d11195c29f311329.bin" data-offset="17863525" data-length="725440" data-type="image/webp">
+        <div class="asset-preview"><img alt="养羊 · 饥饿" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养羊 · 饥饿</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="0" data-length="531168" data-type="image/webp">
+        <div class="asset-preview"><img alt="养羊 · 休息" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养羊 · 休息</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="531168" data-length="474034" data-type="image/webp">
+        <div class="asset-preview"><img alt="养羊 · 工作" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养羊 · 工作</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="1005202" data-length="465979" data-type="image/gif">
+        <div class="asset-preview"><img alt="养鸡 · 点击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养鸡 · 点击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="1471181" data-length="261931" data-type="image/gif">
+        <div class="asset-preview"><img alt="养鸡 · 饥饿" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养鸡 · 饥饿</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="1733112" data-length="455876" data-type="image/webp">
+        <div class="asset-preview"><img alt="养鸡 · 休息" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养鸡 · 休息</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="2188988" data-length="336678" data-type="image/webp">
+        <div class="asset-preview"><img alt="养鸡 · 工作" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养鸡 · 工作</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="2645118" data-length="9213818" data-type="image/webp">
+        <div class="asset-preview"><img alt="loading吃西瓜 2" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>loading吃西瓜 2</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="11858936" data-length="780378" data-type="image/webp">
+        <div class="asset-preview"><img alt="养牛 · 点击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养牛 · 点击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="12639314" data-length="434866" data-type="image/webp">
+        <div class="asset-preview"><img alt="养牛 · 饥饿" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养牛 · 饥饿</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="13074180" data-length="662556" data-type="image/webp">
+        <div class="asset-preview"><img alt="养牛 · 休息" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养牛 · 休息</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="13736736" data-length="1142076" data-type="image/webp">
+        <div class="asset-preview"><img alt="养猪 · 点击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养猪 · 点击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="14878812" data-length="712906" data-type="image/webp">
+        <div class="asset-preview"><img alt="养猪 · 饥饿" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养猪 · 饥饿</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="15591718" data-length="401750" data-type="image/webp">
+        <div class="asset-preview"><img alt="养羊 · 点击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养羊 · 点击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="15993468" data-length="732274" data-type="image/webp">
+        <div class="asset-preview"><img alt="养羊 · 饥饿" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养羊 · 饥饿</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="16725742" data-length="529928" data-type="image/webp">
+        <div class="asset-preview"><img alt="养羊 · 休息" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养羊 · 休息</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="17255670" data-length="475390" data-type="image/webp">
+        <div class="asset-preview"><img alt="养羊 · 工作" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养羊 · 工作</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="17731060" data-length="443072" data-type="image/gif">
+        <div class="asset-preview"><img alt="养鸡 · 点击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养鸡 · 点击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-90c9e514dac0334c.bin" data-offset="18174132" data-length="255893" data-type="image/gif">
+        <div class="asset-preview"><img alt="养鸡 · 饥饿" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养鸡 · 饥饿</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-9727cf5875c8332c.bin" data-offset="0" data-length="736466" data-type="image/gif">
+        <div class="asset-preview"><img alt="养鸡 · 休息" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养鸡 · 休息</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-9727cf5875c8332c.bin" data-offset="736466" data-length="336928" data-type="image/webp">
+        <div class="asset-preview"><img alt="养鸡 · 工作" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>养鸡 · 工作</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-9727cf5875c8332c.bin" data-offset="1073394" data-length="577827" data-type="image/gif">
+        <div class="asset-preview"><img alt="四驱车" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>四驱车</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-9727cf5875c8332c.bin" data-offset="1651221" data-length="3858564" data-type="image/webp">
+        <div class="asset-preview"><img alt="回答正确" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>回答正确</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-9727cf5875c8332c.bin" data-offset="5509785" data-length="1868170" data-type="image/webp">
+        <div class="asset-preview"><img alt="小象伤心1" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>小象伤心1</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-9727cf5875c8332c.bin" data-offset="7377955" data-length="2425134" data-type="image/webp">
+        <div class="asset-preview"><img alt="小象伤心2" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>小象伤心2</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-9727cf5875c8332c.bin" data-offset="9803089" data-length="3226510" data-type="image/webp">
+        <div class="asset-preview"><img alt="小象开心" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>小象开心</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-9727cf5875c8332c.bin" data-offset="13029599" data-length="2142712" data-type="image/webp">
+        <div class="asset-preview"><img alt="小象正常" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>小象正常</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-302bd66d65bf3b2f.bin" data-offset="0" data-length="5340392" data-type="image/webp">
+        <div class="asset-preview"><img alt="建造中" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>建造中</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-302bd66d65bf3b2f.bin" data-offset="5340392" data-length="6724936" data-type="image/webp">
+        <div class="asset-preview"><img alt="建造完成" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>建造完成</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-302bd66d65bf3b2f.bin" data-offset="12065328" data-length="2598576" data-type="image/webp">
+        <div class="asset-preview"><img alt="收音机- · 点击-2" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>收音机- · 点击-2</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-6d1683b6d805e0e7.bin" data-offset="0" data-length="9353274" data-type="image/webp">
+        <div class="asset-preview"><img alt="收音机- · 休息" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>收音机- · 休息</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-6d1683b6d805e0e7.bin" data-offset="9361690" data-length="3391814" data-type="image/webp">
+        <div class="asset-preview"><img alt="牛圈" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>牛圈</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-6d1683b6d805e0e7.bin" data-offset="12753504" data-length="1076302" data-type="image/webp">
+        <div class="asset-preview"><img alt="猪圈" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>猪圈</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-4cd5c585353685e5.bin" data-offset="0" data-length="6458028" data-type="image/webp">
+        <div class="asset-preview"><img alt="等待" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>等待</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-4cd5c585353685e5.bin" data-offset="6459748" data-length="1949980" data-type="image/webp">
+        <div class="asset-preview"><img alt="羊圈" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>羊圈</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-4cd5c585353685e5.bin" data-offset="8409728" data-length="575724" data-type="image/webp">
+        <div class="asset-preview"><img alt="银币" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>银币</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-4cd5c585353685e5.bin" data-offset="8985452" data-length="294688" data-type="image/webp">
+        <div class="asset-preview"><img alt="食物收获" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>食物收获</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-4cd5c585353685e5.bin" data-offset="9280140" data-length="2082334" data-type="image/webp">
+        <div class="asset-preview"><img alt="鸡圈" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>鸡圈</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-4cd5c585353685e5.bin" data-offset="11362474" data-length="695614" data-type="image/webp">
+        <div class="asset-preview"><img alt="四驱车" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>四驱车</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-4cd5c585353685e5.bin" data-offset="12058088" data-length="5055908" data-type="image/webp">
+        <div class="asset-preview"><img alt="回答正确" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>回答正确</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8f8450b45e584e04.bin" data-offset="0" data-length="2504074" data-type="image/webp">
+        <div class="asset-preview"><img alt="小象伤心1" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>小象伤心1</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8f8450b45e584e04.bin" data-offset="2504074" data-length="3488978" data-type="image/webp">
+        <div class="asset-preview"><img alt="小象伤心2" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>小象伤心2</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8f8450b45e584e04.bin" data-offset="5993052" data-length="3959274" data-type="image/webp">
+        <div class="asset-preview"><img alt="小象开心" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>小象开心</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8f8450b45e584e04.bin" data-offset="9952326" data-length="2814046" data-type="image/webp">
+        <div class="asset-preview"><img alt="小象正常" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>小象正常</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8f8450b45e584e04.bin" data-offset="12766372" data-length="4971834" data-type="image/webp">
+        <div class="asset-preview"><img alt="建造中" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>建造中</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-ebe8852d2ff15163.bin" data-offset="0" data-length="6350514" data-type="image/webp">
+        <div class="asset-preview"><img alt="建造完成" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>建造完成</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-ebe8852d2ff15163.bin" data-offset="6350514" data-length="2473308" data-type="image/webp">
+        <div class="asset-preview"><img alt="收音机- · 点击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>收音机- · 点击</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-ebe8852d2ff15163.bin" data-offset="8823822" data-length="9035796" data-type="image/webp">
+        <div class="asset-preview"><img alt="收音机- · 休息" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>收音机- · 休息</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-0a7ef76c539a735c.bin" data-offset="0" data-length="3966370" data-type="image/webp">
+        <div class="asset-preview"><img alt="牛圈" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>牛圈</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-0a7ef76c539a735c.bin" data-offset="3966370" data-length="1325900" data-type="image/webp">
+        <div class="asset-preview"><img alt="猪圈" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>猪圈</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-0a7ef76c539a735c.bin" data-offset="5292270" data-length="6228578" data-type="image/webp">
+        <div class="asset-preview"><img alt="等待" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>等待</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-0a7ef76c539a735c.bin" data-offset="11522568" data-length="2549884" data-type="image/webp">
+        <div class="asset-preview"><img alt="羊圈" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>羊圈</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-0a7ef76c539a735c.bin" data-offset="14072452" data-length="171292" data-type="image/gif">
+        <div class="asset-preview"><img alt="银币的副本" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>银币的副本</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-0a7ef76c539a735c.bin" data-offset="14243744" data-length="317888" data-type="image/webp">
+        <div class="asset-preview"><img alt="食物收获" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>食物收获</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-0a7ef76c539a735c.bin" data-offset="14561632" data-length="2696618" data-type="image/webp">
+        <div class="asset-preview"><img alt="鸡圈" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>鸡圈</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>肥猫大作战 <span>8</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-206c3466f2a058c8.bin" data-offset="0" data-length="4866832" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 1280x720 18s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1280x720 18s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-206c3466f2a058c8.bin" data-offset="4866832" data-length="740493" data-type="image/gif">
+        <div class="asset-preview"><img alt="gifhome 1825x1080 1s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1825x1080 1s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-206c3466f2a058c8.bin" data-offset="5607325" data-length="352068" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 1920x1080 1s-2" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1920x1080 1s-2</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-206c3466f2a058c8.bin" data-offset="5959393" data-length="728116" data-type="image/gif">
+        <div class="asset-preview"><img alt="gifhome 1920x1080 1s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1920x1080 1s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-206c3466f2a058c8.bin" data-offset="6687509" data-length="120032" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="倒计时动效" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>倒计时动效</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-206c3466f2a058c8.bin" data-offset="6807541" data-length="102718" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="游戏界面" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>游戏界面</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-206c3466f2a058c8.bin" data-offset="6910259" data-length="810110" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="肥猫大作战游戏" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>肥猫大作战游戏</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-206c3466f2a058c8.bin" data-offset="7720369" data-length="7813654" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="肥猫测试" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>肥猫测试</a></figcaption>
+      </figure></div></details>
+  </section>
     <nav class="case-footer" aria-label="继续浏览"><a href="./#learning">返回作品时间线</a><a href="story.html"><span>下一个项目</span>《轰啪啦》二维短片</a></nav>
   </main>
   <footer class="footer frame"><span>高地 · GAO DI</span><a href="https://github.com/gaodi-iiiiii" rel="me">GitHub</a><a href="#top">回到顶部</a></footer>

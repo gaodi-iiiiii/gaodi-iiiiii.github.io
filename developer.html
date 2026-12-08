@@ -4,31 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#000000">
-  <meta name="description" content="为网页工具建立一致的状态反馈。高地的交互动效设计案例。">
+  <meta name="description" content="字节小程序开发者平台的 Web 动效语言实践，关注界面层级、状态反馈和交付说明。">
   <title>字节小程序开发者平台 — 高地 Gao Di</title>
   <link rel="icon" href='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%225%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23dbf69f%22/%3E%3C/svg%3E'>
-  <link rel="stylesheet" href="site.css">
-  <script src="demos.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=14">
+  <script src="demos.js?v=14" defer></script>
 </head>
 <body class="case-page" id="top">
   <a class="skip" href="#case-story">跳到项目介绍</a>
   <header class="masthead frame">
     <a class="wordmark" href="./" aria-label="高地，回到首页">GAO DI<span>.</span></a>
-    <nav aria-label="主导航"><a href="./#developer">返回作品时间线</a></nav>
+    <nav aria-label="主导航"><a href="#materials">项目素材</a><a href="./#developer">返回作品</a></nav>
   </header>
   <main class="frame case-main">
-    <header class="case-header"><p class="eyebrow"><time datetime="2021">2021 档案</time><span aria-hidden="true"> / </span>Web 产品</p><h1>字节小程序开发者平台</h1><p class="case-deck">为网页工具建立一致的状态反馈</p><p class="case-scope">Web 动效语言定义与研发交付</p></header>
-    <div class="case-cover"><div class="cover developer-image" style="--cover-name: cover-developer"><img src="developer.webp" fetchpriority="high" alt="旧站公开展示的字节小程序开发者平台"></div><a class="jump-play" href="#play">查看原图</a></div>
-    <section class="case-media" id="play" aria-labelledby="media-title"><div class="case-media-heading"><h2 id="media-title">原始图档</h2></div><div class="case-gallery"><figure><a href="developer.webp"><img src="developer.webp" alt="原项目截图 · 字节小程序开发者平台" loading="lazy"></a><figcaption>原项目截图 · 字节小程序开发者平台</figcaption></figure></div></section>
+    <header class="case-header"><p class="eyebrow"><time datetime="2021">2021 档案</time><span aria-hidden="true"> / </span>Web 产品</p><h1>字节小程序开发者平台</h1><p class="case-deck">围绕操作与界面关系梳理 Web 动效语言</p><p class="case-scope">Web 动效语言与研发交付实践</p></header>
+    
     <div class="case-layout" id="case-story">
       <nav class="case-nav" aria-label="项目章节"><a href="#background">项目背景</a><a href="#role">我的职责</a><a href="#design">设计内容</a><a href="#reflection">项目总结</a></nav>
       <article class="case-story">
-        <section id="background"><h2>项目背景</h2><p>开发者在 Web 平台完成小程序的配置和管理。这里的动效服务于操作流程，需要让用户看清内容从哪里打开、状态何时改变，以及当前操作是否完成。</p></section>
-        <section id="role"><h2>我的职责</h2><p>我负责定义平台的 Web 端动效语言，输出设计方案，并与研发一起检查交付后的表现。</p></section>
-        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>界面过渡与操作反馈分层</h3><p>页面和面板的运动交代结构关系。更短的反馈用于点击、选中和状态更新，使信息密集的操作保持节奏。</p></div><div class="chapter"><h3>为研发提供可沿用的规则</h3><p>按触发条件、初始和目标状态描述动效，并通过样例说明视觉层级与时序。</p></div></section>
-        <section id="reflection"><h2>项目总结</h2><p>搭建工具型产品的动效语言，主要解决界面关系、状态确认和重复场景的一致性。具体案例从旧站归档整理。</p></section>
+        <section id="background"><h2>项目背景</h2><p>开发者平台承载配置和管理等操作，用户需要在信息较多的界面中理解内容层级、操作结果和当前状态。</p><p>Web 动效需要配合这些任务，既交代界面变化的关系，也避免重复、强烈的运动影响操作节奏。项目关注不同场景中动效规则的一致性及其交付方式。</p></section>
+        <section id="role"><h2>我的职责</h2><p>我参与平台 Web 端动效语言的定义，输出相关动效方案与交付说明，并配合研发检查实现后的表现。</p></section>
+        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>根据操作层级分配动效强度</h3><p>页面级变化和局部反馈承担不同任务。页面或面板发生变化时，需要让用户理解内容之间的空间与层级关系；局部操作发生变化时，则需要清楚确认当前状态。</p><p>设计中需要据此区分运动范围、视觉强度和时序。高频操作的反馈应保持克制，使用户能够持续完成任务；较大的界面变化则需要给出足够线索，帮助用户建立新的位置关系。</p><p>这类动效语言的价值体现在相似场景能够遵循相似规则，用户不必为每次变化重新理解界面。</p></div><div class="chapter"><h3>把动效方案转化为可检查的行为说明</h3><p>交付需要从效果演示进一步落实到行为描述：什么事件触发变化，变化从哪个状态开始，到哪个状态结束，哪些元素先后响应，以及各自承担什么信息。</p><p>这些描述为设计与研发提供共同的检查对象。实现效果出现差异时，可以定位到触发条件、状态、层级或时序，而不只依赖主观感受讨论。</p><p>这部分工作体现了工具型产品中的动效组织和规范沟通。</p></div></section>
+        <section id="reflection"><h2>项目总结</h2><p>这段实践关注动效规则如何服务操作，以及设计意图如何被传递到实现和检查中。它体现的是 Web 产品动效的组织方法与交付能力。</p></section>
       </article>
     </div>
+    <section class="case-materials" id="materials" aria-labelledby="materials-title">
+    <div class="case-media-heading"><h2 id="materials-title">项目素材</h2><a href="archive.html#developer">查看项目图档</a></div>
+    
+  </section>
     <nav class="case-footer" aria-label="继续浏览"><a href="./#developer">返回作品时间线</a><a href="quiz.html"><span>下一个项目</span>头号英雄</a></nav>
   </main>
   <footer class="footer frame"><span>高地 · GAO DI</span><a href="https://github.com/gaodi-iiiiii" rel="me">GitHub</a><a href="#top">回到顶部</a></footer>

@@ -4,33 +4,130 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#000000">
-  <meta name="description" content="用连续反馈把孩子从等待带到课堂任务。高地的交互动效设计案例。">
+  <meta name="description" content="小盒课堂的任务入口提示、视频加载失败反馈与角色动效档案，关注学习流程中的状态表达。">
   <title>小盒课堂 · AI 直播课 — 高地 Gao Di</title>
   <link rel="icon" href='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%225%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23dbf69f%22/%3E%3C/svg%3E'>
-  <link rel="stylesheet" href="site.css">
-  <script src="demos.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=14">
+  <script src="demos.js?v=14" defer></script>
 </head>
 <body class="case-page" id="top">
   <a class="skip" href="#case-story">跳到项目介绍</a>
   <header class="masthead frame">
     <a class="wordmark" href="./" aria-label="高地，回到首页">GAO DI<span>.</span></a>
-    <nav aria-label="主导航"><a href="./#classroom">返回作品时间线</a></nav>
+    <nav aria-label="主导航"><a href="#materials">项目素材</a><a href="./#classroom">返回作品</a></nav>
   </header>
   <main class="frame case-main">
-    <header class="case-header"><p class="eyebrow"><time datetime="2019">2019</time><span aria-hidden="true"> / </span>教育产品</p><h1>小盒课堂 · AI 直播课</h1><p class="case-deck">用连续反馈把孩子从等待带到课堂任务</p><p class="case-scope">课堂流程、任务动效与小螃蟹入口角色</p></header>
-    <div class="case-cover"><div class="cover classroom-image" style="--cover-name: cover-classroom"><img src="classroom.webp" fetchpriority="high" alt="小盒课堂挑战任务的动画画面"></div><a class="jump-play" href="#play">观看作品</a></div>
-    <section class="case-media" id="play" aria-labelledby="media-title"><div class="case-media-heading"><h2 id="media-title">作品播放</h2><div class="media-options" aria-label="选择片段"><button type="button" aria-controls="clip-0" data-clip="0" aria-pressed="true">挑战任务</button><button type="button" aria-controls="clip-1" data-clip="1" aria-pressed="false">视频加载失败</button><button type="button" aria-controls="clip-2" data-clip="2" aria-pressed="false">小螃蟹入口</button></div></div><div data-playlist><figure class="clip" id="clip-0" data-panel="0"><div class="player-stage"><video controls playsinline preload="metadata" aria-label="挑战任务" poster="classroom.webp"><source src="classroom-challenge.mp4" type="video/mp4"><a href="classroom-challenge.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放挑战任务" hidden></button></div><figcaption>原始作品 · 课堂任务引导</figcaption></figure>
-<figure class="clip" id="clip-1" data-panel="1"><div class="player-stage"><video controls playsinline preload="none" aria-label="视频加载失败" poster="classroom.webp"><source src="classroom-loading.mp4" type="video/mp4"><a href="classroom-loading.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放视频加载失败" hidden></button></div><figcaption>原始作品 · 课堂异常反馈</figcaption></figure>
-<figure class="clip" id="clip-2" data-panel="2"><div class="player-stage"><video controls playsinline preload="none" aria-label="小螃蟹入口" poster="classroom.webp"><source src="classroom-crab.mp4" type="video/mp4"><a href="classroom-crab.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放小螃蟹入口" hidden></button></div><figcaption>原始作品 · 快速上课入口角色</figcaption></figure></div></section>
+    <header class="case-header"><p class="eyebrow"><time datetime="2019">2019</time><span aria-hidden="true"> / </span>教育产品</p><h1>小盒课堂 · AI 直播课</h1><p class="case-deck">用任务提示与异常反馈承接课堂流程</p><p class="case-scope">课堂界面动效、任务入口与角色表现</p></header>
+    <section class="case-media" id="play" aria-label="作品播放"><div data-playlist style="--cover-name: cover-classroom"><figure class="clip" id="clip-0" data-panel="0"><div class="player-stage"><video controls playsinline preload="metadata" aria-label="挑战任务入口"><source src="classroom-challenge.mp4" type="video/mp4"><a href="classroom-challenge.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放挑战任务入口" hidden></button></div><figcaption>任务入口演示：通过角色与横幅突出挑战任务。</figcaption></figure>
+<figure class="clip" id="clip-1" data-panel="1"><div class="player-stage"><video controls playsinline preload="none" aria-label="视频加载失败"><source src="classroom-loading.mp4" type="video/mp4"><a href="classroom-loading.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放视频加载失败" hidden></button></div><figcaption>异常反馈演示：角色、加载失败说明与重新获取按钮同时呈现。</figcaption></figure>
+<figure class="clip" id="clip-2" data-panel="2"><div class="player-stage"><video controls playsinline preload="none" aria-label="角色动效档案"><source src="classroom-crab.mp4" type="video/mp4"><a href="classroom-crab.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放角色动效档案" hidden></button></div><figcaption>角色动效档案：主体动作与配件变化组成短段演出。</figcaption></figure></div><div class="media-options" aria-label="选择片段" hidden><button type="button" aria-controls="clip-0" data-clip="0" aria-pressed="true">挑战任务入口</button><button type="button" aria-controls="clip-1" data-clip="1" aria-pressed="false">视频加载失败</button><button type="button" aria-controls="clip-2" data-clip="2" aria-pressed="false">角色动效档案</button></div></section>
     <div class="case-layout" id="case-story">
       <nav class="case-nav" aria-label="项目章节"><a href="#background">项目背景</a><a href="#role">我的职责</a><a href="#design">设计内容</a><a href="#reflection">项目总结</a></nav>
       <article class="case-story">
-        <section id="background"><h2>项目背景</h2><p>AI 直播课从登录、等待、进入课堂，到完成挑战和查看排行榜有多次状态转变。面对儿童用户，动效要帮助辨认下一步，也要在加载异常时及时交代当前情况。</p></section>
-        <section id="role"><h2>我的职责</h2><p>我参与相关产品的动效制作，包括登录页、等待与转场、课堂任务、排行榜和视频加载失败。档案中的小螃蟹用于快速上课入口，包含点击、未解锁、休息和工作状态。</p></section>
-        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>上课前后的节奏</h3><p>通过等待和即将上课的反馈连接登录与课堂内容。进入教学时收住场景动效，把注意力交给课程。</p></div><div class="chapter"><h3>任务和错误分别表达</h3><p>完成挑战需要明确的结果反馈，排行榜要能区分变化和最后结果。加载失败时，中断原来的等待反馈，直接表达当前遇到的问题。</p></div><div class="chapter"><h3>用入口角色表达当下状态</h3><p>为小螃蟹制作即时点击和持续状态两类动效。未解锁、休息与工作都有相应的角色姿态，儿童可通过形象变化识别场景。</p></div></section>
-        <section id="reflection"><h2>项目总结</h2><p>角色和视觉反馈都有明确的流程位置。短动画表明用户操作有了响应，持续状态说明系统正在等待或处理什么。</p></section>
+        <section id="background"><h2>项目背景</h2><p>课堂产品包含登录、等待、进入任务、查看结果和内容异常等状态。儿童需要辨认这些变化，并理解当前可以做什么。</p><p>角色和动态效果能够建立注意焦点，但教学内容、任务说明和恢复操作同样需要清楚呈现。项目需要根据不同流程位置调整表现强度，让动效配合学习任务。</p></section>
+        <section id="role"><h2>我的职责</h2><p>我参与相关教育产品的界面与角色动效制作，工作涉及登录、等待、课堂任务、排行榜及视频加载失败等场景。</p><p>当前案例重点展示任务入口提示、异常反馈和角色动态表现。</p></section>
+        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>用视觉层级引导注意进入任务</h3><p>挑战任务入口通过角色、横幅和装饰效果集中呈现，背景任务路径相应减弱，使当前任务成为主要焦点。</p><p>这种引导需要同时处理情绪与信息。角色建立亲和的表达，横幅明确任务名称，装饰效果提供出现时的强调。用户首先发现任务，再理解任务，最后进入操作。</p><p>设计中还需要控制强调后的持续强度。入口建立后，应保留清楚的任务信息，避免动画长期维持高强度，影响阅读。</p></div><div class="chapter"><h3>在异常状态中说明问题并承接恢复</h3><p>视频加载失败与正常等待具有不同含义。等待反馈表达内容仍在准备，异常反馈则需要明确说明当前出现问题，并提供恢复操作。</p><p>角色可以延续产品的情绪表达，但失败说明和重新获取按钮需要保持可见。动画与静态信息共同工作，使儿童既能感知状态，也能找到下一步操作。</p><p>检查重点包括文字与按钮是否受到角色动作遮挡、持续动画是否争夺注意力，以及异常画面能否独立说明当前情况。</p></div><div class="chapter"><h3>通过主体与局部动作组织角色表现</h3><p>角色动画需要先建立稳定的主体轮廓和重心，再通过局部动作、配件和装饰变化形成层次。不同部件的动作节奏相互配合，能够使角色保持生动，也避免所有元素同时运动造成视觉混乱。</p><p>角色用于界面时，还需要结合实际位置控制运动范围。动画应保留足够表现力，同时照顾周围文字、按钮和课程内容的阅读。</p><p>当前独立角色片段的具体业务入口仍需核实，因此本页聚焦动画表现，不将其直接定义为某种未确认的课堂状态。</p></div></section>
+        <section id="reflection"><h2>项目总结</h2><p>课堂动效需要对应具体的信息任务。任务入口负责建立焦点，异常反馈负责说明问题和恢复操作，角色动画则通过适当的节奏与强度参与表达。</p></section>
       </article>
     </div>
+    <section class="case-materials" id="materials" aria-labelledby="materials-title">
+    <div class="case-media-heading"><h2 id="materials-title">项目素材</h2><a href="archive.html#classroom">查看项目图档</a></div>
+    <details class="asset-group"><summary>角色状态 <span>8</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-f9d9dd2ad02310ed.bin" data-offset="17983997" data-length="413195" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="0" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>0</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-35691c20d007e40e.bin" data-offset="0" data-length="1120432" data-type="image/webp">
+        <div class="asset-preview"><img alt=" · 工作" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link> · 工作</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-35691c20d007e40e.bin" data-offset="1120432" data-length="742492" data-type="image/webp">
+        <div class="asset-preview"><img alt="休息" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>休息</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-35691c20d007e40e.bin" data-offset="1896068" data-length="3414962" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 1280x720 10s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1280x720 10s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-35691c20d007e40e.bin" data-offset="5311030" data-length="1087040" data-type="image/webp">
+        <div class="asset-preview"><img alt=" · 工作" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link> · 工作</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-35691c20d007e40e.bin" data-offset="10125814" data-length="721620" data-type="image/webp">
+        <div class="asset-preview"><img alt="休息" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>休息</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-35691c20d007e40e.bin" data-offset="12087396" data-length="721620" data-type="image/webp">
+        <div class="asset-preview"><img alt="未解锁" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>未解锁</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-35691c20d007e40e.bin" data-offset="14226954" data-length="721620" data-type="image/webp">
+        <div class="asset-preview"><img alt="点击" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>点击</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>课堂流程 <span>16</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-35691c20d007e40e.bin" data-offset="15952804" data-length="1620058" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 1253x720 10s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1253x720 10s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="0" data-length="1683820" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 1253x720 10s的副本" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1253x720 10s的副本</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="1683820" data-length="1788516" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 1278x720 10s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1278x720 10s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="3472336" data-length="1804818" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 1278x720 10s的副本" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1278x720 10s的副本</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="5277154" data-length="501304" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 1280x720 5s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1280x720 5s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="5778458" data-length="1029752" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 1333x750 4s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1333x750 4s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="6808210" data-length="1382916" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 1333x750 5s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1333x750 5s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="8191126" data-length="1109824" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 1623x750 10s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 1623x750 10s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="9300950" data-length="2832644" data-type="image/webp">
+        <div class="asset-preview"><img alt="gifhome 640x394 10s" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>gifhome 640x394 10s</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="12133594" data-length="497812" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="即将开始上课" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>即将开始上课</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="12631406" data-length="395783" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="完成任务" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>完成任务</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="13027189" data-length="2214791" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="总合成 5" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>总合成 5</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="15241980" data-length="438438" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="挑战任务" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>挑战任务</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="15680418" data-length="237434" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="排行榜" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>排行榜</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="15917852" data-length="191190" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="登陆页面动效" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>登陆页面动效</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-bd8a0e4ee0ea2fd6.bin" data-offset="16109042" data-length="176693" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="视频加载失败" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>视频加载失败</a></figcaption>
+      </figure></div></details>
+  </section>
     <nav class="case-footer" aria-label="继续浏览"><a href="./#classroom">返回作品时间线</a><a href="learning.html"><span>下一个项目</span>知识乐园与学习游戏</a></nav>
   </main>
   <footer class="footer frame"><span>高地 · GAO DI</span><a href="https://github.com/gaodi-iiiiii" rel="me">GitHub</a><a href="#top">回到顶部</a></footer>

@@ -4,33 +4,51 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#000000">
-  <meta name="description" content="把首页氛围、点击反馈与进入游戏衔接起来。高地的交互动效设计案例。">
+  <meta name="description" content="5D 游戏中心的赛车场景、模式选择与服务说明切换，以及动态入口和多语言素材适配实践。">
   <title>5D 游戏中心 — 高地 Gao Di</title>
   <link rel="icon" href='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%225%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23dbf69f%22/%3E%3C/svg%3E'>
-  <link rel="stylesheet" href="site.css">
-  <script src="demos.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=14">
+  <script src="demos.js?v=14" defer></script>
 </head>
 <body class="case-page" id="top">
   <a class="skip" href="#case-story">跳到项目介绍</a>
   <header class="masthead frame">
     <a class="wordmark" href="./" aria-label="高地，回到首页">GAO DI<span>.</span></a>
-    <nav aria-label="主导航"><a href="./#games">返回作品时间线</a></nav>
+    <nav aria-label="主导航"><a href="#materials">项目素材</a><a href="./#games">返回作品</a></nav>
   </header>
   <main class="frame case-main">
-    <header class="case-header"><p class="eyebrow"><time datetime="2026">2026</time><span aria-hidden="true"> / </span>车载娱乐</p><h1>5D 游戏中心</h1><p class="case-deck">把首页氛围、点击反馈与进入游戏衔接起来</p><p class="case-scope">页面切换、动态入口及多场景素材适配</p></header>
-    <div class="case-cover"><div class="cover gd-film-image" style="--cover-name: cover-games"><img src="gd-games-expand.webp" fetchpriority="high" alt="5D 游戏中心卡片原片画面"></div><a class="jump-play" href="#play">观看作品</a></div>
-    <section class="case-media" id="play" aria-labelledby="media-title"><div class="case-media-heading"><h2 id="media-title">作品播放</h2><div class="media-options" aria-label="选择片段"><button type="button" aria-controls="clip-0" data-clip="0" aria-pressed="true">点击与卡片缩放</button><button type="button" aria-controls="clip-1" data-clip="1" aria-pressed="false">首页按钮效果</button><button type="button" aria-controls="clip-2" data-clip="2" aria-pressed="false">赛车场景衔接</button></div></div><div data-playlist><figure class="clip" id="clip-0" data-panel="0"><div class="player-stage"><video controls playsinline preload="metadata" aria-label="点击与卡片缩放" poster="gd-games-expand.webp"><source src="gd-games-expand.mp4" type="video/mp4"><a href="gd-games-expand.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放点击与卡片缩放" hidden></button></div><figcaption>原片 · 从入口反馈到卡片缩放，网页版为静音</figcaption></figure>
-<figure class="clip" id="clip-1" data-panel="1"><div class="player-stage"><video controls playsinline preload="none" aria-label="首页按钮效果" poster="gd-games-button.webp"><source src="gd-games-button.mp4" type="video/mp4"><a href="gd-games-button.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放首页按钮效果" hidden></button></div><figcaption>原片 · 游戏入口的动态反馈，网页版为静音</figcaption></figure>
-<figure class="clip" id="clip-2" data-panel="2"><div class="player-stage"><video controls playsinline preload="none" aria-label="赛车场景衔接" poster="gd-games-full.webp"><source src="gd-games-full.mp4" type="video/mp4"><a href="gd-games-full.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放赛车场景衔接" hidden></button></div><figcaption>原片 · 赛车预览视频与场景过渡，网页版为静音</figcaption></figure></div></section>
+    <header class="case-header"><p class="eyebrow"><time datetime="2026">2026</time><span aria-hidden="true"> / </span>车载娱乐</p><h1>5D 游戏中心</h1><p class="case-deck">连接赛车场景、操控选择与进入前引导</p><p class="case-scope">页面切换、动态入口与多语言素材适配</p></header>
+    <section class="case-media" id="play" aria-label="作品播放"><div data-playlist style="--cover-name: cover-games"><figure class="clip" id="clip-0" data-panel="0"><div class="player-stage"><video controls playsinline preload="metadata" aria-label="模式选择与服务说明" poster="gd-games-expand.webp"><source src="gd-games-expand.mp4" type="video/mp4"><a href="gd-games-expand.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放模式选择与服务说明" hidden></button></div><figcaption>页面切换演示：操控模式与系统服务说明交替呈现，赛车场景持续保留。</figcaption></figure>
+<figure class="clip" id="clip-1" data-panel="1"><div class="player-stage"><video controls playsinline preload="none" aria-label="赛车入口与场景" poster="gd-games-button.webp"><source src="gd-games-button.mp4" type="video/mp4"><a href="gd-games-button.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放赛车入口与场景" hidden></button></div><figcaption>赛车入口演示：标题与操作入口叠加在持续运动的场景上。</figcaption></figure>
+<figure class="clip" id="clip-2" data-panel="2"><div class="player-stage"><video controls playsinline preload="none" aria-label="赛车场景预览" poster="gd-games-full.webp"><source src="gd-games-full.mp4" type="video/mp4"><a href="gd-games-full.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放赛车场景预览" hidden></button></div><figcaption>场景视频：以车身、烟尘和镜头变化表达赛车氛围。</figcaption></figure></div><div class="media-options" aria-label="选择片段" hidden><button type="button" aria-controls="clip-0" data-clip="0" aria-pressed="true">模式选择与服务说明</button><button type="button" aria-controls="clip-1" data-clip="1" aria-pressed="false">赛车入口与场景</button><button type="button" aria-controls="clip-2" data-clip="2" aria-pressed="false">赛车场景预览</button></div></section>
     <div class="case-layout" id="case-story">
       <nav class="case-nav" aria-label="项目章节"><a href="#background">项目背景</a><a href="#role">我的职责</a><a href="#design">设计内容</a><a href="#reflection">项目总结</a></nav>
       <article class="case-story">
-        <section id="background"><h2>项目背景</h2><p>游戏中心首页以视频表现不同游戏的氛围，用户通过可操作的入口浏览和进入游戏。点击反馈需要及时，内容变化也要与场景视频衔接，避免入口状态和背景节奏脱节。</p></section>
-        <section id="role"><h2>我的职责</h2><p>我参与页面切换与首页视频衔接，制作赛车、寻宝等游戏入口的动态效果，并跟进多语言和左右舵素材适配。</p></section>
-        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>把点击反馈与页面扩展分成两个阶段</h3><p>点击入口时，按钮先明确给出反馈，随后镜头与卡片过渡到目标状态。背景视频负责气氛和动势，实时界面负责交互响应，两者在同一入口上衔接。</p></div><div class="chapter"><h3>让选中状态能被持续识别</h3><p>选中项通过尺寸与视觉重心变化获得焦点。过渡前后保留游戏入口的识别线索，让用户知道刚才选择的是什么。</p></div><div class="chapter"><h3>为不同版式保留编辑空间</h3><p>多语言适配关注标签长短和可读性，左右舵布局适配关注入场方向与构图重心。动态素材按可调整的元素交付，便于针对不同屏幕位置修正。</p></div></section>
-        <section id="reflection"><h2>项目总结</h2><p>游戏气氛由素材表现，用户操作由实时界面响应。两条时序分开设计后，入口可以既有情绪也有清晰的操作反馈。</p></section>
+        <section id="background"><h2>项目背景</h2><p>游戏中心需要通过赛车场景和动态素材建立娱乐氛围，同时让用户完成入口选择、操控模式选择和进入前的服务说明。</p><p>背景视频具有预先安排的镜头与运动节奏，界面则需要承接用户随时发生的操作。两者叠加后，既可能出现视觉焦点竞争，也可能使用户难以区分场景演出和当前流程。</p><p>项目需要协调动态场景、界面步骤与操作入口，并适应多语言和左右舵场景。</p></section>
+        <section id="role"><h2>我的职责</h2><p>我参与页面切换与首页视频衔接，制作和调整赛车、寻宝等相关动态素材，并跟进按钮动效、多语言及左右舵版式的素材适配。</p></section>
+        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>让流程推进发生在连续的场景中</h3><p>操控模式与服务说明属于同一段进入流程。切换时保留赛车场景，通过局部内容区变化说明步骤推进，让用户在环境连续的情况下理解当前需要关注的信息。</p><p>这种处理需要区分持续存在的信息和阶段性信息。背景负责维持游戏语境，内容区负责交代当前步骤，操作入口则承接下一步行动。</p><p>设计重点包括内容切换时的焦点迁移、新旧信息的交接顺序，以及背景运动是否干扰说明文字的阅读。</p></div><div class="chapter"><h3>分配场景表现与操作反馈的职责</h3><p>赛车、烟尘和镜头变化用于建立氛围，标题与按钮用于说明游戏和操作。入口反馈需要独立于背景的演出节奏进行考虑，使用户能够及时察觉操作是否获得响应。</p><p>画面构成也需要为界面保留阅读位置。背景中最强的运动区域、对比最鲜明的文字和按钮不宜相互竞争，否则用户会在不同焦点之间反复切换。</p><p>我在相关动态素材和页面衔接中，关注场景的视觉重心与界面布局之间的关系，使动态表现能够配合操作流程。</p></div><div class="chapter"><h3>针对语言和左右舵版式调整素材</h3><p>文字长度变化会影响按钮内部留白、标签位置以及动画过程中的可读性。多语言适配需要检查静止状态，也需要检查文字在入场、强调和退出时是否完整。</p><p>左右舵版式还涉及视觉方向和构图重心。适配时需要分别判断哪些元素可以调整位置，哪些内容需要保持正常阅读方向，以及主体运动是否仍然适合新的界面位置。</p><p>因此，素材适配需要结合最终版式进行检查，不能仅以文件尺寸一致作为完成标准。</p></div></section>
+        <section id="reflection"><h2>项目总结</h2><p>这个案例的重点是动态素材与产品流程之间的配合。场景负责氛围，界面负责说明与操作；设计工作围绕两者的焦点、时序和版式关系展开。</p></section>
       </article>
     </div>
+    <section class="case-materials" id="materials" aria-labelledby="materials-title">
+    <div class="case-media-heading"><h2 id="materials-title">项目素材</h2><a href="archive.html#games">查看项目图档</a></div>
+    <details class="asset-group"><summary>游戏中心 <span>4</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-d769c703a12ac84e.bin" data-offset="10600777" data-length="2237529" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="5D游戏中心点击—缩放最终" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>5D游戏中心点击—缩放最终</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d769c703a12ac84e.bin" data-offset="12838306" data-length="1300591" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="选中选项" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>选中选项</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d769c703a12ac84e.bin" data-offset="14138897" data-length="404762" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="首页btn效果" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>首页btn效果</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-d769c703a12ac84e.bin" data-offset="14543659" data-length="1879096" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="高清素材版 完整版" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>高清素材版 完整版</a></figcaption>
+      </figure></div></details>
+  </section>
     <nav class="case-footer" aria-label="继续浏览"><a href="./#games">返回作品时间线</a><a href="developer.html"><span>下一个项目</span>字节小程序开发者平台</a></nav>
   </main>
   <footer class="footer frame"><span>高地 · GAO DI</span><a href="https://github.com/gaodi-iiiiii" rel="me">GitHub</a><a href="#top">回到顶部</a></footer>

@@ -4,33 +4,75 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#000000">
-  <meta name="description" content="让角色看向发声者，并在转向中继续表达。高地的交互动效设计案例。">
+  <meta name="description" content="理想同学角色朝向、表情动作与皮肤资源的设计实践，呈现实时角色组织与适配的思路。">
   <title>理想同学 · 实时角色 — 高地 Gao Di</title>
   <link rel="icon" href='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%225%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23dbf69f%22/%3E%3C/svg%3E'>
-  <link rel="stylesheet" href="site.css">
-  <script src="demos.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=14">
+  <script src="demos.js?v=14" defer></script>
 </head>
 <body class="case-page" id="top">
   <a class="skip" href="#case-story">跳到项目介绍</a>
   <header class="masthead frame">
     <a class="wordmark" href="./" aria-label="高地，回到首页">GAO DI<span>.</span></a>
-    <nav aria-label="主导航"><a href="./#assistant">返回作品时间线</a></nav>
+    <nav aria-label="主导航"><a href="#materials">项目素材</a><a href="./#assistant">返回作品</a></nav>
   </header>
   <main class="frame case-main">
-    <header class="case-header"><p class="eyebrow"><time datetime="2026">2026</time><span aria-hidden="true"> / </span>实时角色</p><h1>理想同学 · 实时角色</h1><p class="case-deck">让角色看向发声者，并在转向中继续表达</p><p class="case-scope">语义动作定义、Spine 资源与多车型适配</p></header>
-    <div class="case-cover"><div class="cover gd-film-image" style="--cover-name: cover-assistant"><img src="gd-assistant-skins.webp" fetchpriority="high" alt="理想同学皮肤预览的原片画面"></div><a class="jump-play" href="#play">观看作品</a></div>
-    <section class="case-media" id="play" aria-labelledby="media-title"><div class="case-media-heading"><h2 id="media-title">作品播放</h2><div class="media-options" aria-label="选择片段"><button type="button" aria-controls="clip-0" data-clip="0" aria-pressed="true">无级转脸</button><button type="button" aria-controls="clip-1" data-clip="1" aria-pressed="false">表情动作预览</button><button type="button" aria-controls="clip-2" data-clip="2" aria-pressed="false">皮肤预览</button></div></div><div data-playlist><figure class="clip" id="clip-0" data-panel="0"><div class="player-stage"><video controls playsinline preload="metadata" aria-label="无级转脸" poster="gd-assistant-turn.webp"><source src="gd-assistant-turn.mp4" type="video/mp4"><a href="gd-assistant-turn.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放无级转脸" hidden></button></div><figcaption>原片 · 连续朝向变化</figcaption></figure>
-<figure class="clip" id="clip-1" data-panel="1"><div class="player-stage"><video controls playsinline preload="none" aria-label="表情动作预览" poster="gd-assistant-expression.webp"><source src="gd-assistant-expression.mp4" type="video/mp4"><a href="gd-assistant-expression.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放表情动作预览" hidden></button></div><figcaption>原片 · 表情与动作资源总览</figcaption></figure>
-<figure class="clip" id="clip-2" data-panel="2"><div class="player-stage"><video controls playsinline preload="none" aria-label="皮肤预览" poster="gd-assistant-skins.webp"><source src="gd-assistant-skins.mp4" type="video/mp4"><a href="gd-assistant-skins.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放皮肤预览" hidden></button></div><figcaption>原片 · 形象与皮肤切换展示</figcaption></figure></div></section>
+    <header class="case-header"><p class="eyebrow"><time datetime="2026">2026</time><span aria-hidden="true"> / </span>实时角色</p><h1>理想同学 · 实时角色</h1><p class="case-deck">组织角色朝向、语义动作与皮肤变化</p><p class="case-scope">角色动作、Spine 资源与座舱适配实践</p></header>
+    <section class="case-media" id="play" aria-label="作品播放"><div data-playlist style="--cover-name: cover-assistant"><figure class="clip" id="clip-0" data-panel="0"><div class="player-stage"><video controls playsinline preload="metadata" aria-label="角色朝向变化" poster="gd-assistant-turn.webp"><source src="gd-assistant-turn.mp4" type="video/mp4"><a href="gd-assistant-turn.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放角色朝向变化" hidden></button></div><figcaption>角色转向演示：通过眼睛与面部的位置变化表达不同朝向。</figcaption></figure>
+<figure class="clip" id="clip-1" data-panel="1"><div class="player-stage"><video controls playsinline preload="none" aria-label="表情与动作资源" poster="gd-assistant-expression.webp"><source src="gd-assistant-expression.mp4" type="video/mp4"><a href="gd-assistant-expression.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放表情与动作资源" hidden></button></div><figcaption>表情与动作资源总览：并列比较不同表情及动作变化。</figcaption></figure>
+<figure class="clip" id="clip-2" data-panel="2"><div class="player-stage"><video controls playsinline preload="none" aria-label="皮肤与配件预览" poster="gd-assistant-skins.webp"><source src="gd-assistant-skins.mp4" type="video/mp4"><a href="gd-assistant-skins.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放皮肤与配件预览" hidden></button></div><figcaption>资源预览：角色皮肤与配件在同一控制结构中的呈现。</figcaption></figure></div><div class="media-options" aria-label="选择片段" hidden><button type="button" aria-controls="clip-0" data-clip="0" aria-pressed="true">角色朝向变化</button><button type="button" aria-controls="clip-1" data-clip="1" aria-pressed="false">表情与动作资源</button><button type="button" aria-controls="clip-2" data-clip="2" aria-pressed="false">皮肤与配件预览</button></div></section>
     <div class="case-layout" id="case-story">
       <nav class="case-nav" aria-label="项目章节"><a href="#background">项目背景</a><a href="#role">我的职责</a><a href="#design">设计内容</a><a href="#reflection">项目总结</a></nav>
       <article class="case-story">
-        <section id="background"><h2>项目背景</h2><p>初期的二维形象使用预制动画，每个转向使用固定角度。座舱里发声者可能位于不同座位，助手也会出现在不同屏幕上。角色需要连续地调整朝向，同时自然切换表情和回应。</p></section>
-        <section id="role"><h2>我的职责</h2><p>我参与梳理语义与动作的对应关系，提出采用 Spine，定义转脸约束、动作混合与配件联动。制作和更新形象资源，处理普通、儿童皮肤及深浅主题，并参与实车适配。</p></section>
-        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>让朝向与动作独立控制</h3><p>在 Spine 中将形象控制点绑定到骨骼与约束，朝向映射为横纵两个输入。表情和语义动作在当前朝向上播放。即使角色正在转头，动作也能自然衔接。</p></div><div class="chapter"><h3>让皮肤和配件沿用同一套动作</h3><p>将普通、儿童形象和主题差异整理为可切换的皮肤。定义道具出现、跟随、消失的关系，确保转向或切换动作时配件保持一致。后续形象更新沿用这套交互逻辑。</p></div><div class="chapter"><h3>在实车校准阅读感受</h3><p>比较中控、副驾、后排屏的呈现位置与不同座位的发声方向。按车型调校角度范围和映射，让注视方向清楚，并避免在边缘角度发生突变。</p></div></section>
-        <section id="reflection"><h2>项目总结</h2><p>把位置、语义动作和外观作为独立输入，可以让同一套角色资源处理不同座舱和对话状态。实车调校集中在映射范围，无需为每个朝向重做动作。</p></section>
+        <section id="background"><h2>项目背景</h2><p>理想同学需要出现在不同座舱屏幕上，并面向不同位置的乘员。角色朝向会随空间关系变化，表情和语义动作又需要在对话过程中切换，皮肤与主题还会改变角色的外观。</p><p>这些变化具有不同的时间特征：朝向通常连续变化，表情与语义动作则按状态或事件切换。项目需要协调它们之间的关系，使角色在转向、回应和外观变化时保持连贯。</p></section>
+        <section id="role"><h2>我的职责</h2><p>我参与语义与动作关系的梳理、Spine 形象资源制作与更新，以及转向约束、动作混合、皮肤、配件和深浅主题适配，并参与座舱呈现效果的检查与调校。</p></section>
+        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>分别组织方向输入与角色表演</h3><p>固定方向的预制动画能够表达某个明确朝向，但面对连续变化的乘员位置时，需要更灵活地控制角色面部与视线。</p><p>在角色资源组织中，通过骨骼与约束承接朝向变化，同时分别组织表情和语义动作。方向控制回答“角色面向哪里”，动作播放承担“角色正在表达什么”，两者需要在同一形象中协调。</p><p>设计检查因此需要覆盖组合状态：角色转向时，眼形与表情是否仍然自然；动作切换时，朝向是否突变；极端角度下，轮廓与五官是否仍可辨认。单独播放每个动作自然，并不意味着组合后也能连贯。</p></div><div class="chapter"><h3>让皮肤和配件延续动作关系</h3><p>不同皮肤会改变轮廓、材质感和配件体积，即使沿用同一套动作结构，视觉感受也可能不同。较大的帽饰或道具会改变重心，局部动作也可能在某种外观下被遮挡。</p><p>我参与形象资源与皮肤适配，检查外观变化后的动作关系，包括配件何时出现、如何跟随主体、何时退出，以及转向过程中是否发生分离或不合理穿插。</p><p>深浅主题还需要检查轮廓、五官和局部装饰的可辨认程度。适配关注角色完整表达，既包含颜色，也包含动作在不同背景下是否清楚。</p></div><div class="chapter"><h3>以座舱空间校准角色朝向</h3><p>屏幕中的朝向表现需要结合角色所在位置和乘员所在位置理解。同一个面部偏移量，在不同屏幕、不同观看方向下，可能形成不同的注视感受。</p><p>座舱适配需要检查转向范围、方向映射和边缘表现，让角色看向某个位置时具有明确的方向感，同时避免过度变形。</p><p>这部分工作将资源预览中的效果放回实际显示关系中判断，关注乘员看到的角色是否自然，以及不同屏幕上的表现是否具有一致性。</p></div></section>
+        <section id="reflection"><h2>项目总结</h2><p>本项目体现了角色动画在实时交互中的组织方式：分别处理方向、动作和外观，再检查组合后的表现。个人工作主要集中在角色资源、动态表达和座舱适配，不扩展为整套 AI 对话或任务系统的设计归属。</p></section>
       </article>
     </div>
+    <section class="case-materials" id="materials" aria-labelledby="materials-title">
+    <div class="case-media-heading"><h2 id="materials-title">项目素材</h2></div>
+    <details class="asset-group"><summary>角色资源与调校 <span>10</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-f9d9dd2ad02310ed.bin" data-offset="1927300" data-length="311559" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="6套皮肤" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>6套皮肤</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f9d9dd2ad02310ed.bin" data-offset="2238859" data-length="1022668" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="demo222" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>demo222</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f9d9dd2ad02310ed.bin" data-offset="3261527" data-length="1570360" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="demo2 tool" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>demo2 tool</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f9d9dd2ad02310ed.bin" data-offset="4831887" data-length="170317" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="skeleton-animation" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>skeleton-animation</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f9d9dd2ad02310ed.bin" data-offset="5002204" data-length="148323" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="打断唤醒演示 3" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>打断唤醒演示 3</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f9d9dd2ad02310ed.bin" data-offset="5150527" data-length="3830058" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="无极转脸" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>无极转脸</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f9d9dd2ad02310ed.bin" data-offset="8980585" data-length="152662" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="理想同学无极" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>理想同学无极</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f9d9dd2ad02310ed.bin" data-offset="9133247" data-length="3091553" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="理想同学表情预览" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>理想同学表情预览</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f9d9dd2ad02310ed.bin" data-offset="12224800" data-length="899331" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="理想同学表情预览 0612" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>理想同学表情预览 0612</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f9d9dd2ad02310ed.bin" data-offset="13124131" data-length="1299099" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="约束" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>约束</a></figcaption>
+      </figure></div></details>
+  </section>
     <nav class="case-footer" aria-label="继续浏览"><a href="./#assistant">返回作品时间线</a><a href="games.html"><span>下一个项目</span>5D 游戏中心</a></nav>
   </main>
   <footer class="footer frame"><span>高地 · GAO DI</span><a href="https://github.com/gaodi-iiiiii" rel="me">GitHub</a><a href="#top">回到顶部</a></footer>

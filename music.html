@@ -4,35 +4,154 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#000000">
-  <meta name="description" content="让同一首歌连贯地穿过列表、卡片与全屏。高地的交互动效设计案例。">
+  <meta name="description" content="车载播放器的列表与全屏切换、多尺寸适配和 K 歌图标动效，以及公共歌词组件的协作完善。">
   <title>车载播放器与动态歌词 — 高地 Gao Di</title>
   <link rel="icon" href='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%225%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23dbf69f%22/%3E%3C/svg%3E'>
-  <link rel="stylesheet" href="site.css">
-  <script src="demos.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=14">
+  <script src="demos.js?v=14" defer></script>
 </head>
 <body class="case-page" id="top">
   <a class="skip" href="#case-story">跳到项目介绍</a>
   <header class="masthead frame">
     <a class="wordmark" href="./" aria-label="高地，回到首页">GAO DI<span>.</span></a>
-    <nav aria-label="主导航"><a href="./#music">返回作品时间线</a></nav>
+    <nav aria-label="主导航"><a href="#materials">项目素材</a><a href="./#music">返回作品</a></nav>
   </header>
   <main class="frame case-main">
-    <header class="case-header"><p class="eyebrow"><time datetime="2026">2026</time><span aria-hidden="true"> / </span>座舱体验</p><h1>车载播放器与动态歌词</h1><p class="case-deck">让同一首歌连贯地穿过列表、卡片与全屏</p><p class="case-scope">页面转场、多尺寸适配、歌词组件与 K 歌图标</p></header>
-    <div class="case-cover"><div class="cover gd-film-image" style="--cover-name: cover-music"><img src="gd-music-list.webp" fetchpriority="high" alt="车载播放器全屏列表切换到歌词的原片画面"></div><a class="jump-play" href="#play">观看作品</a></div>
-    <section class="case-media" id="play" aria-labelledby="media-title"><div class="case-media-heading"><h2 id="media-title">作品播放</h2><div class="media-options" aria-label="选择片段"><button type="button" aria-controls="clip-0" data-clip="0" aria-pressed="true">全屏列表与歌词</button><button type="button" aria-controls="clip-1" data-clip="1" aria-pressed="false">新版播放器切换</button><button type="button" aria-controls="clip-2" data-clip="2" aria-pressed="false">4 倍与 5 倍卡</button><button type="button" aria-controls="clip-3" data-clip="3" aria-pressed="false">超长句上移</button><button type="button" aria-controls="clip-4" data-clip="4" aria-pressed="false">有麦与无麦 K 歌</button></div></div><div data-playlist><figure class="clip" id="clip-0" data-panel="0"><div class="player-stage"><video controls playsinline preload="metadata" aria-label="全屏列表与歌词" poster="gd-music-list.webp"><source src="gd-music-list.mp4" type="video/mp4"><a href="gd-music-list.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放全屏列表与歌词" hidden></button></div><figcaption>原片 · 选中封面在列表和全屏歌词间交接，网页版为静音</figcaption></figure>
-<figure class="clip" id="clip-1" data-panel="1"><div class="player-stage"><video controls playsinline preload="none" aria-label="新版播放器切换" poster="gd-music-update.webp"><source src="gd-music-update.mp4" type="video/mp4"><a href="gd-music-update.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放新版播放器切换" hidden></button></div><figcaption>原片节选 · 封面、播控与当前句在常态和全屏之间重排，网页版为静音</figcaption></figure>
-<figure class="clip" id="clip-2" data-panel="2"><div class="player-stage"><video controls playsinline preload="none" aria-label="4 倍与 5 倍卡" poster="gd-music-size.webp"><source src="gd-music-size.mp4" type="video/mp4"><a href="gd-music-size.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放4 倍与 5 倍卡" hidden></button></div><figcaption>原片 · 保持歌词与封面的相对关系，随窗口宽度连续缩放，网页版为静音</figcaption></figure>
-<figure class="clip" id="clip-3" data-panel="3"><div class="player-stage"><video controls playsinline preload="none" aria-label="超长句上移" poster="gd-music-long.webp"><source src="gd-music-long.mp4" type="video/mp4"><a href="gd-music-long.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放超长句上移" hidden></button></div><figcaption>原片节选 · 大字区域上移一行，露出同一句的后续文字，网页版为静音</figcaption></figure>
-<figure class="clip" id="clip-4" data-panel="4"><div class="player-stage"><video controls playsinline preload="none" aria-label="有麦与无麦 K 歌" poster="gd-music-karaoke.webp"><source src="gd-music-karaoke.mp4" type="video/mp4"><a href="gd-music-karaoke.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放有麦与无麦 K 歌" hidden></button></div><figcaption>原片 · 无麦激活、有麦激活、无麦关闭的图标变化，网页版为静音</figcaption></figure></div></section>
+    <header class="case-header"><p class="eyebrow"><time datetime="2026">2026</time><span aria-hidden="true"> / </span>座舱体验</p><h1>车载播放器与动态歌词</h1><p class="case-deck">在列表、卡片与全屏之间，延续歌曲和阅读焦点</p><p class="case-scope">独立定义页面转场与 K 歌图标动效，共同完善公共歌词组件</p></header>
+    <section class="case-media" id="play" aria-label="作品播放"><div data-playlist style="--cover-name: cover-music"><figure class="clip" id="clip-0" data-panel="0"><div class="player-stage"><video controls playsinline preload="metadata" aria-label="列表与全屏歌词" poster="gd-music-list.webp"><source src="gd-music-list.mp4" type="video/mp4"><a href="gd-music-list.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放列表与全屏歌词" hidden></button></div><figcaption>独立设计的页面转场演示：选中封面在列表与歌词布局间交接，其他封面退场或恢复。</figcaption></figure>
+<figure class="clip" id="clip-1" data-panel="1"><div class="player-stage"><video controls playsinline preload="none" aria-label="新版播放器切换" poster="gd-music-update.webp"><source src="gd-music-update.mp4" type="video/mp4"><a href="gd-music-update.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放新版播放器切换" hidden></button></div><figcaption>新版布局适配演示：大封面收为歌曲信息旁的小封面，歌词与播控重新排布。</figcaption></figure>
+<figure class="clip" id="clip-2" data-panel="2"><div class="player-stage"><video controls playsinline preload="none" aria-label="不同倍卡尺寸切换" poster="gd-music-size.webp"><source src="gd-music-size.mp4" type="video/mp4"><a href="gd-music-size.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放不同倍卡尺寸切换" hidden></button></div><figcaption>多尺寸切换演示：播放器区域宽度变化时，歌词与封面随布局调整。</figcaption></figure>
+<figure class="clip" id="clip-3" data-panel="3"><div class="player-stage"><video controls playsinline preload="none" aria-label="超长句按行上移方案" poster="gd-music-long.webp"><source src="gd-music-long.mp4" type="video/mp4"><a href="gd-music-long.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放超长句按行上移方案" hidden></button></div><figcaption>长句方案演示：大字区域按行上移，露出同一句的后续文字；下方保留下一句预览。</figcaption></figure>
+<figure class="clip" id="clip-4" data-panel="4"><div class="player-stage"><video controls playsinline preload="none" aria-label="K 歌图标状态" poster="gd-music-karaoke.webp"><source src="gd-music-karaoke.mp4" type="video/mp4"><a href="gd-music-karaoke.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放K 歌图标状态" hidden></button></div><figcaption>独立设计的 K 歌图标状态演示：展示有麦、无麦与关闭条件下的图标及调节入口变化。</figcaption></figure></div><div class="media-options" aria-label="选择片段" hidden><button type="button" aria-controls="clip-0" data-clip="0" aria-pressed="true">列表与全屏歌词</button><button type="button" aria-controls="clip-1" data-clip="1" aria-pressed="false">新版播放器切换</button><button type="button" aria-controls="clip-2" data-clip="2" aria-pressed="false">不同倍卡尺寸切换</button><button type="button" aria-controls="clip-3" data-clip="3" aria-pressed="false">超长句按行上移方案</button><button type="button" aria-controls="clip-4" data-clip="4" aria-pressed="false">K 歌图标状态</button></div></section>
     <div class="case-layout" id="case-story">
       <nav class="case-nav" aria-label="项目章节"><a href="#background">项目背景</a><a href="#role">我的职责</a><a href="#design">设计内容</a><a href="#reflection">项目总结</a></nav>
       <article class="case-story">
-        <section id="background"><h2>项目背景</h2><p>车载音乐播放器有常态卡片、沉浸式大字歌词与专辑列表等布局。用户展开或缩回播放器时，需要看懂屏幕空间如何变化，也要能继续识别当前歌曲与正在播放的歌词。歌词能力还要适应不同字号、行数及歌曲节奏。</p></section>
-        <section id="role"><h2>我的职责</h2><p>我独立定义列表与全屏歌词、主副驾不同倍卡之间的转场，以及有麦／无麦 K 歌图标动效，并适配新版车机播放器。我和另一位设计师共同完善歌词组件。点击反馈和点击后滚动由她定义，我补充后续细节并参与研发联调与走查。</p></section>
-        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>按页面结构选择转场</h3><p>2、3 倍常态布局与 4、5 倍全屏布局各有一套信息结构。同结构内用位置和尺寸连续变化，跨结构时让旧内容先退、新内容接入。全屏列表切歌词时，通过移动选中的封面维持歌曲识别，其他封面逐步退场，大字歌词接入。</p></div><div class="chapter"><h3>让字幕跟随播放时间</h3><p>逐字高亮、上移与长音变化使用播放时间驱动。设计上区分顺播、暂停、快进快退。连续播放时迁移阅读焦点，进度跨跳时先定位目标句再换内容。字幕持续时间决定可用的动画时长。</p></div><div class="chapter"><h3>处理双行与超长句</h3><p>当前句超过两行时，在第二行末字接近唱完时按实际行高上移，露出同一句的后续文字。下方小字继续预告下一句。联调中也检查了长音发光与遮罩裁边，防止大字缩放后被切掉。</p></div><div class="chapter"><h3>让 K 歌状态可辨认</h3><p>围绕无麦关闭、无麦激活、有麦激活定义图形变化及调节入口的展开关系。图标承担模式提示，附属控件表达当前可做的操作。</p></div></section>
-        <section id="reflection"><h2>项目总结</h2><p>用共用元素交代页面之间的关系，用播放时钟控制歌词内部的变化。转场和歌词规则可以分开配置，更新卡片布局时仍能沿用播放逻辑。</p></section>
+        <section id="background"><h2>项目背景</h2><p>车载音乐播放器同时承载歌曲浏览、播放控制和歌词阅读。用户在封面列表、常态卡片、全屏歌词以及不同窗口尺寸之间切换时，界面的信息密度、视觉重心和操作位置都会发生变化。</p><p>转场需要解释这些布局之间的关系：当前歌曲去了哪里，歌词为什么成为画面主体，收起后又如何回到原来的浏览位置。如果封面、歌词和播控同时改变位置与尺寸，用户就需要重新寻找当前内容。</p><p>歌词内部还有另一类变化。逐字高亮、单字上移、长音缩放与发光都跟随歌曲推进，用户又可能在播放过程中点击或按压歌词。项目因此需要同时协调页面布局、播放进度和用户操作，让动态表现始终围绕阅读展开。</p></section>
+        <section id="role"><h2>我的职责</h2><p>我独立定义全屏歌词与列表页之间、不同倍卡尺寸之间的切换动效，以及有麦／无麦条件下的 K 歌图标动效，并负责新版车机播放器切换的动效适配。</p><p>公共歌词组件由我和另一位设计师共同完成。点击反馈和点击后的自动滚动由对方定义；我补充并跟进单字上移、长音发光与缩放、遮罩切边，以及按压背景与动态文字对齐等细节，目前这些内容均已落地。</p></section>
+        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>用共同元素连接列表与歌词布局</h3><p>在封面列表中，选中专辑承担歌曲识别和浏览焦点；进入全屏歌词后，歌词成为主体，封面转为辅助信息。我以选中封面作为两种布局之间的视觉锚点，让它在页面切换中延续身份，再安排其他封面退出、歌词进入。</p><p>这里需要同时处理元素关系与运动时序。选中封面的变化交代“当前歌曲仍在继续”，其他封面的退场降低浏览信息的干扰，歌词随后建立新的阅读焦点。返回列表时，再让封面回到选中位置，恢复浏览语境。</p><p>不同倍卡尺寸和新版播放器存在信息重排，不能统一套用一组缩放关系。我分别考虑封面、播控与歌词在目标布局中的职责，处理位置、尺寸和显隐变化。新版播放器中，大封面收为歌曲信息旁的小封面，为歌词释放阅读区域，同时保留当前歌曲的识别线索。</p><p>这一部分体现的是对页面关系和信息优先级的判断：哪些元素需要保持连续，哪些内容应先退出，以及用户应该按什么顺序理解新的布局。</p></div><div class="chapter"><h3>协调逐字运动、长音表现与触控反馈</h3><p>公共歌词组件中的逐字高亮用于标记播放位置，我补充的单字上移进一步强调当前演唱字符。上移幅度需要能够被感知，也要保持整句排版稳定，避免文字在逐字播放时形成持续跳动的阅读负担。</p><p>长音拥有更长的表现时间，因此加入发光与缩放，强化声音持续的感受。设计重点是分配几种效果的职责：高亮交代进度，上移提供轻量强调，缩放与发光承担较强的长音表现。它们叠加后，仍需保持字形和整句内容清楚。</p><p>文字一旦发生位移、缩放或发光，实际显示范围就可能超出静态排版边界。我补充遮罩相关规则并跟进落地，处理动态文字与光效在边缘被裁切的问题。检查范围也从静止画面扩展到动画全过程，包括字符放大、上移以及靠近显示边缘时的表现。</p><p>按压背景与动态文字对齐则涉及交互层和播放层的协调。文字正在上移或缩放时，视觉重心会偏离静态位置，按压背景可能因此显得不居中。我在原有点击反馈定义上补充这部分对齐细节，并跟进落地。点击反馈本身及点击后的自动滚动，仍由另一位设计师定义。</p><p>这些工作使组件完善从单个效果的表现，深入到多个动态状态同时发生时的协调。</p></div><div class="chapter"><h3>用按行位移组织超长歌词方案</h3><p>当当前句超过两行时，有限的大字区域无法一次显示完整内容。若持续滚动，用户需要一边跟随文字位置、一边追踪演唱进度，阅读位置会不断变化。</p><p>在现有长句方案中，以整行作为移动单位：当播放推进到后续内容需要出现的阶段，大字区域向上移动一个行距，已读内容退出，未显示的部分进入可视区域，下方继续保留下一句预览。</p><p>这种处理把两种变化分开：同一句内部的展开通过按行位移表达，进入下一句则沿用换句逻辑。位移距离应与实际排版行高对应，避免不同字号或窗口下出现半行露出、裁切位置不一致等问题。</p><p>方案后续需确认末字触发时机、多行连续展开，以及拖动进度与切歌后的状态恢复。</p></div><div class="chapter"><h3>用 K 歌图标区分设备条件与功能状态</h3><p>K 歌图标需要同时表达有麦／无麦条件，以及当前功能是否激活。仅靠一个图形变化，容易让设备条件和功能状态混在一起，因此需要协调图标形态、激活表现及附属调节入口。</p><p>我独立定义这些状态之间的动态变化，让用户能够辨认当前模式，并通过展开的调节控件理解此时可以进行的操作。图标负责状态提示，附属控件负责操作承接，两者在变化过程中保持对应关系。</p><p>设计检查的重点包括激活和关闭后的最终状态是否明确、过渡过程中是否产生含义模糊的中间形态，以及控件展开后是否影响原有播放器的阅读层级。</p></div></section>
+        <section id="reflection"><h2>项目总结</h2><p>这个项目包含页面转场和公共组件两个层面的工作。我独立完成播放器布局切换与 K 歌图标动效，在共同歌词组件中补充并落地了具体的运动、显示和触控协调细节。</p><p>设计判断也由单个动画的表现，延伸到多种状态同时发生时，信息、阅读和操作能否保持一致。</p></section>
       </article>
     </div>
+    <section class="case-materials" id="materials" aria-labelledby="materials-title">
+    <div class="case-media-heading"><h2 id="materials-title">项目素材</h2><a href="archive.html#music">查看项目图档</a></div>
+    <details class="asset-group"><summary>K 歌状态 <span>4</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-206c3466f2a058c8.bin" data-offset="15534023" data-length="428264" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="K歌 从左向右" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>K歌 从左向右</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-206c3466f2a058c8.bin" data-offset="15962287" data-length="53916" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="无麦关闭 有麦激活 无麦关闭" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>无麦关闭 有麦激活 无麦关闭</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-206c3466f2a058c8.bin" data-offset="16016203" data-length="58245" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="无麦激活" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>无麦激活</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-206c3466f2a058c8.bin" data-offset="16074448" data-length="68665" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="无麦激活 有麦激活 无麦关闭" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>无麦激活 有麦激活 无麦关闭</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>多尺寸切换 <span>7</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-206c3466f2a058c8.bin" data-offset="16143113" data-length="190291" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="0309常态 3倍卡" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>0309常态 3倍卡</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="0" data-length="2568370" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="4倍 网易大列表切换2" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>4倍 网易大列表切换2</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="2568370" data-length="510904" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="5倍 4倍" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>5倍 4倍</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="3079274" data-length="836741" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="5倍 4倍 大列表" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>5倍 4倍 大列表</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="4028527" data-length="633649" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="主驾2倍卡 4倍" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>主驾2倍卡 4倍</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="4662176" data-length="457348" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="主驾3倍卡 全屏" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>主驾3倍卡 全屏</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="5119524" data-length="688156" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="副驾2倍卡 全屏" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>副驾2倍卡 全屏</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>播放器切换与 K 歌 <span>5</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="5807680" data-length="178110" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="主驾2倍卡 全屏" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>主驾2倍卡 全屏</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="5985790" data-length="318695" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="全屏列表切换歌词" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>全屏列表切换歌词</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="6304485" data-length="591546" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="播放器歌词页面切换 1011" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>播放器歌词页面切换 1011</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="6896031" data-length="488841" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="音乐播控 常态列表-全屏" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>音乐播控 常态列表-全屏</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="7384872" data-length="638571" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="音乐播控 常态歌词-全屏" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>音乐播控 常态歌词-全屏</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>歌词组件 <span>14</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="8023443" data-length="383561" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="5x超长歌词2" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>5x超长歌词2</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="8896722" data-length="359346" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="standby歌词" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>standby歌词</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="9256068" data-length="525385" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="录屏2026-10-19 15.19.36" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>录屏2026-10-19 15.19.36</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="9781453" data-length="803303" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="录屏2026-10-19 15.22.51" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>录屏2026-10-19 15.22.51</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="10584756" data-length="1622284" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="播放器歌词 Final" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>播放器歌词 Final</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="12207040" data-length="289673" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="播放器歌词 打开和关闭翻译" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>播放器歌词 打开和关闭翻译</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="12496713" data-length="154744" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="播放器歌词 点击反馈" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>播放器歌词 点击反馈</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="12651457" data-length="1467110" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="播放器歌词 点击滚动" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>播放器歌词 点击滚动</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="14118567" data-length="569993" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="播放器歌词 自动滚动" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>播放器歌词 自动滚动</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="14688560" data-length="680386" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="播放器歌词 自由滑动" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>播放器歌词 自由滑动</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="15368946" data-length="1353357" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="播放器歌词 视图滑动（无遮罩）" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>播放器歌词 视图滑动（无遮罩）</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="16722303" data-length="1178745" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="播放器歌词 视图滑动（有遮罩）" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>播放器歌词 视图滑动（有遮罩）</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="17901048" data-length="44017" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="短音单词" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>短音单词</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="17945065" data-length="88300" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="长音单词" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>长音单词</a></figcaption>
+      </figure></div></details>
+  </section>
     <nav class="case-footer" aria-label="继续浏览"><a href="./#music">返回作品时间线</a><a href="symbols.html"><span>下一个项目</span>灵动符号 DS</a></nav>
   </main>
   <footer class="footer frame"><span>高地 · GAO DI</span><a href="https://github.com/gaodi-iiiiii" rel="me">GitHub</a><a href="#top">回到顶部</a></footer>

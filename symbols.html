@@ -4,33 +4,288 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#000000">
-  <meta name="description" content="把常见图标反馈做成十种可复用的动画模板。高地的交互动效设计案例。">
+  <meta name="description" content="围绕图层结构、运动轴心与播放方式组织符号动效模板，展示弹跳、摇摆和替换样例。">
   <title>灵动符号 DS — 高地 Gao Di</title>
   <link rel="icon" href='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%225%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%229%22 fill=%22%23dbf69f%22/%3E%3C/svg%3E'>
-  <link rel="stylesheet" href="site.css">
-  <script src="demos.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=14">
+  <script src="demos.js?v=14" defer></script>
 </head>
 <body class="case-page" id="top">
   <a class="skip" href="#case-story">跳到项目介绍</a>
   <header class="masthead frame">
     <a class="wordmark" href="./" aria-label="高地，回到首页">GAO DI<span>.</span></a>
-    <nav aria-label="主导航"><a href="./#symbols">返回作品时间线</a></nav>
+    <nav aria-label="主导航"><a href="#materials">项目素材</a><a href="./#symbols">返回作品</a></nav>
   </header>
   <main class="frame case-main">
-    <header class="case-header"><p class="eyebrow"><time datetime="2026">2026</time><span aria-hidden="true"> / </span>设计系统</p><h1>灵动符号 DS</h1><p class="case-deck">把常见图标反馈做成十种可复用的动画模板</p><p class="case-scope">控件动效规范、模板制作、图层配置与交付</p></header>
-    <div class="case-cover"><div class="cover gd-film-image" style="--cover-name: cover-symbols"><img src="gd-symbols-bounce.webp" fetchpriority="high" alt="灵动符号按图层弹跳的原始动效画面"></div><a class="jump-play" href="#play">观看作品</a></div>
-    <section class="case-media" id="play" aria-labelledby="media-title"><div class="case-media-heading"><h2 id="media-title">作品播放</h2><div class="media-options" aria-label="选择片段"><button type="button" aria-controls="clip-0" data-clip="0" aria-pressed="true">分层弹跳</button><button type="button" aria-controls="clip-1" data-clip="1" aria-pressed="false">分层摇摆</button><button type="button" aria-controls="clip-2" data-clip="2" aria-pressed="false">符号替换</button></div></div><div data-playlist><figure class="clip" id="clip-0" data-panel="0"><div class="player-stage"><video controls playsinline preload="metadata" aria-label="分层弹跳" poster="gd-symbols-bounce.webp"><source src="gd-symbols-bounce.mp4" type="video/mp4"><a href="gd-symbols-bounce.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放分层弹跳" hidden></button></div><figcaption>原始模板 · 逐层向上弹跳</figcaption></figure>
-<figure class="clip" id="clip-1" data-panel="1"><div class="player-stage"><video controls playsinline preload="none" aria-label="分层摇摆" poster="gd-symbols-wiggle.webp"><source src="gd-symbols-wiggle.mp4" type="video/mp4"><a href="gd-symbols-wiggle.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放分层摇摆" hidden></button></div><figcaption>原始模板 · 各图层围绕轴心摇摆</figcaption></figure>
-<figure class="clip" id="clip-2" data-panel="2"><div class="player-stage"><video controls playsinline preload="none" aria-label="符号替换" poster="gd-symbols-replace.webp"><source src="gd-symbols-replace.mp4" type="video/mp4"><a href="gd-symbols-replace.mp4">打开影片</a></video><button class="screen-play" data-video-start type="button" aria-label="播放符号替换" hidden></button></div><figcaption>原始模板 · 替换前后符号的图层衔接</figcaption></figure></div></section>
+    <header class="case-header"><p class="eyebrow"><time datetime="2026">2026</time><span aria-hidden="true"> / </span>设计系统</p><h1>灵动符号 DS</h1><p class="case-deck">用图层、轴心与时序组织可复用的符号动效</p><p class="case-scope">控件动效规范、模板制作与图层配置</p></header>
+    <section class="case-media" id="play" aria-label="作品播放"><div data-playlist style="--cover-name: cover-symbols"><figure class="clip" id="clip-0" data-panel="0"><div class="player-stage"><video controls playsinline preload="metadata" aria-label="分层弹跳" poster="gd-symbols-bounce.webp"><source src="gd-symbols-bounce.mp4" type="video/mp4"><a href="gd-symbols-bounce.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放分层弹跳" hidden></button></div><figcaption>模板样例：图标部件以位移和回弹呈现分层响应。</figcaption></figure>
+<figure class="clip" id="clip-1" data-panel="1"><div class="player-stage"><video controls playsinline preload="none" aria-label="图层摇摆" poster="gd-symbols-wiggle.webp"><source src="gd-symbols-wiggle.mp4" type="video/mp4"><a href="gd-symbols-wiggle.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放图层摇摆" hidden></button></div><figcaption>模板样例：围绕部件轴心组织摇摆，保持符号轮廓可辨。</figcaption></figure>
+<figure class="clip" id="clip-2" data-panel="2"><div class="player-stage"><video controls playsinline preload="none" aria-label="符号替换" poster="gd-symbols-replace.webp"><source src="gd-symbols-replace.mp4" type="video/mp4"><a href="gd-symbols-replace.mp4">打开视频</a></video><button class="screen-play" data-video-start type="button" aria-label="播放符号替换" hidden></button></div><figcaption>模板样例：在两个符号状态之间衔接形态变化。</figcaption></figure></div><div class="media-options" aria-label="选择片段" hidden><button type="button" aria-controls="clip-0" data-clip="0" aria-pressed="true">分层弹跳</button><button type="button" aria-controls="clip-1" data-clip="1" aria-pressed="false">图层摇摆</button><button type="button" aria-controls="clip-2" data-clip="2" aria-pressed="false">符号替换</button></div></section>
     <div class="case-layout" id="case-story">
       <nav class="case-nav" aria-label="项目章节"><a href="#background">项目背景</a><a href="#role">我的职责</a><a href="#design">设计内容</a><a href="#reflection">项目总结</a></nav>
       <article class="case-story">
-        <section id="background"><h2>项目背景</h2><p>座舱与 App 中的图标用来表达导航、操作反馈及状态切换。同一种反馈要出现在不同尺寸、不同图层结构的符号上，逐个制作会增加调试成本，也容易让相近的操作出现不同的运动表现。</p></section>
-        <section id="role"><h2>我的职责</h2><p>我负责控件动画的设计效果与规范，制作十种动效模板，编写 UI 和动画使用手册。整理图标后完成分层、运动轴心与动画设置，并向研发交付资源和使用说明。</p></section>
-        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>按状态选择模板</h3><p>将十种模板分成进退场、操作强调、持续状态和符号替换。包括出现、消失、弹跳、缩放、摇摆、旋转、呼吸、脉冲、可变颜色和替换。模板的选择与要表达的反馈相关。</p></div><div class="chapter"><h3>分开定义整体和图层行为</h3><p>整体动效适用于轮廓完整的图标。图层动效可让部件依次响应，或只让语义发生变化的部分运动。规范同时标明运动方向、轴心、延迟和可用的播放方式。</p></div><div class="chapter"><h3>把设计语言变成交付规则</h3><p>用动效样片和参数示例说明单次与循环的使用条件，并记录适合的图层划分和替换边界。研发可以据此复用模板，设计师也能用同样的标准检查效果。</p></div></section>
-        <section id="reflection"><h2>项目总结</h2><p>模板提供统一的运动基础，图层配置保留不同图标的结构和语义。两者一起交付，才能减少业务侧重复定义动效。</p></section>
+        <section id="background"><h2>项目背景</h2><p>座舱与 App 中的图标需要表达操作反馈、持续状态和功能切换。同一种反馈会出现在不同尺寸、不同图层结构的符号上，逐个制作容易产生运动表现不一致的问题。</p><p>模板能够提供共同的运动基础，但图标的结构和语义并不相同。相同的缩放或摇摆应用到不同符号时，可能因为轴心、部件关系和视觉重心不同，产生完全不同的感受。</p><p>项目需要同时建立运动规则与使用条件，让模板能够适应具体符号，并为设计配置和研发交付提供明确说明。</p></section>
+        <section id="role"><h2>我的职责</h2><p>我负责控件动画效果与规范，参与动效模板制作、图标分层、运动轴心设置和资源整理，并编写相关使用说明，向研发交付资源与配置要求。</p></section>
+        <section id="design"><h2>设计内容</h2><div class="chapter"><h3>根据反馈任务选择运动方式</h3><p>图标出现、操作确认、持续状态和符号替换，承担的信息任务不同。进退场需要说明内容的出现与离开；操作强调需要让用户察觉一次响应；持续状态则需要控制循环强度，避免长期占据注意力。</p><p>因此，模板的选择首先对应反馈任务，再决定使用弹跳、缩放、摇摆、旋转或其他运动形式。这样可以让动画名称与实际用途建立联系，避免仅凭视觉偏好选择效果。</p><p>运动对象也需要与语义对应。如果变化发生在某个局部部件，就需要判断是否只强调这一部分；如果整个符号都需要响应，再使用整体运动。</p></div><div class="chapter"><h3>把图层结构和轴心纳入配置</h3><p>整体动效与图层动效具有不同的表达能力。整体运动保留完整轮廓，适合统一响应；分层运动则可以通过响应顺序和相对位移突出部件关系。</p><p>分层后，需要进一步定义各部件的轴心、方向、幅度与延迟。尤其是摇摆和旋转，轴心位置直接影响部件的运动轨迹；缩放则需要考虑视觉重心，避免符号在变化过程中产生无意的偏移。</p><p>我将这些配置条件与动画资源一起整理，使模板在适配新图标时有具体的检查依据，也让设计师能够判断当前符号是否适合直接套用。</p></div><div class="chapter"><h3>让使用说明承接设计意图</h3><p>模板交付需要说明动画何时播放、如何结束、是否允许循环，以及符号替换时旧状态与新状态如何交接。</p><p>替换动画尤其需要保持语义可辨。过渡中的形态可以变化，但最终状态应及时建立，避免用户看到一个持续含义不明的中间图形。</p><p>使用说明因此同时包含效果样例和配置边界。设计与研发可以据此讨论问题究竟来自资源本身、图层设置，还是播放方式，减少沟通中对“感觉不对”的笼统描述。</p></div></section>
+        <section id="reflection"><h2>项目总结</h2><p>这个项目的重点是把运动表现、符号结构与使用条件一起交付。模板提供共同基础，图层配置保留符号差异，使用说明则让这些规则能够被理解和检查。</p></section>
       </article>
     </div>
+    <section class="case-materials" id="materials" aria-labelledby="materials-title">
+    <div class="case-media-heading"><h2 id="materials-title">项目素材</h2><a href="archive.html#symbols">查看项目图档</a></div>
+    <details class="asset-group"><summary>出现 <span>4</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="18625483" data-length="18887" data-type="image/gif">
+        <div class="asset-preview"><img alt="1出现 按图层 向上" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>1出现 按图层 向上</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="18644370" data-length="25100" data-type="image/gif">
+        <div class="asset-preview"><img alt="1出现 按图层 向下" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>1出现 按图层 向下</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="18669470" data-length="19080" data-type="image/gif">
+        <div class="asset-preview"><img alt="1出现 整个符号 向上" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>1出现 整个符号 向上</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="18688550" data-length="23737" data-type="image/gif">
+        <div class="asset-preview"><img alt="1出现 整个符号 向下" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>1出现 整个符号 向下</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>动效模板 <span>14</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="18712287" data-length="18634" data-type="image/gif">
+        <div class="asset-preview"><img alt="9 1" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>9 1</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="18730921" data-length="18548" data-type="image/gif">
+        <div class="asset-preview"><img alt="9 4" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>9 4</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="18749469" data-length="5005" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="Lottie Voice Clip 0-1" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>Lottie Voice Clip 0-1</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="18754474" data-length="6562" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="Lottie Voice Clip 1-0" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>Lottie Voice Clip 1-0</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="18761036" data-length="11290" data-type="image/gif">
+        <div class="asset-preview"><img alt="  2" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>  2</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="18772326" data-length="11167" data-type="image/gif">
+        <div class="asset-preview"><img alt="  5" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>  5</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="18783493" data-length="14654" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="iOS 亮度" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>iOS 亮度</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-f4ad2454ea5ba942.bin" data-offset="18798147" data-length="15944" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="iOS 信号" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>iOS 信号</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="0" data-length="478691" data-type="image/gif">
+        <div class="asset-preview"><img alt="img v3 02ii 22c4cbc5-7c2b-401d-86ab-d3e0bd2e435g" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>img v3 02ii 22c4cbc5-7c2b-401d-86ab-d3e0bd2e435g</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="478691" data-length="259644" data-type="video/mp4">
+        <div class="asset-preview"><video controls playsinline preload="metadata" aria-label="在 iOS 上切换静音模式时，铃铛与灵动岛一起摆动 ·设计法术 --- Bell wiggles together with th" hidden></video><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>在 iOS 上切换静音模式时，铃铛与灵动岛一起摆动 ·设计法术 --- Bell wiggles together with th</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="738335" data-length="67988" data-type="image/gif">
+        <div class="asset-preview"><img alt="符号位移" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>符号位移</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="806323" data-length="46742" data-type="image/gif">
+        <div class="asset-preview"><img alt="符号位移30" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>符号位移30</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="853065" data-length="53040" data-type="image/gif">
+        <div class="asset-preview"><img alt="跳动 按图层" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>跳动 按图层</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="906105" data-length="55370" data-type="image/gif">
+        <div class="asset-preview"><img alt="跳动 整个符号" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>跳动 整个符号</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>呼吸 <span>4</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="961475" data-length="107999" data-type="image/gif">
+        <div class="asset-preview"><img alt="呼吸 按图层" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>呼吸 按图层</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1069474" data-length="111366" data-type="image/gif">
+        <div class="asset-preview"><img alt="呼吸 整个符号" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>呼吸 整个符号</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1180840" data-length="104183" data-type="image/gif">
+        <div class="asset-preview"><img alt="呼吸无跳动 按图层" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>呼吸无跳动 按图层</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1285023" data-length="111637" data-type="image/gif">
+        <div class="asset-preview"><img alt="呼吸无跳动 整个符号" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>呼吸无跳动 整个符号</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>弹跳 <span>4</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1396660" data-length="29892" data-type="image/gif">
+        <div class="asset-preview"><img alt="弹跳 按图层 向上" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>弹跳 按图层 向上</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1426552" data-length="28295" data-type="image/gif">
+        <div class="asset-preview"><img alt="弹跳 按图层 向下" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>弹跳 按图层 向下</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1454847" data-length="33646" data-type="image/gif">
+        <div class="asset-preview"><img alt="弹跳 整个符号 向上" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>弹跳 整个符号 向上</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1488493" data-length="32286" data-type="image/gif">
+        <div class="asset-preview"><img alt="弹跳 整个符号 向下" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>弹跳 整个符号 向下</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>徽章 <span>3</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1520779" data-length="28167" data-type="image/gif">
+        <div class="asset-preview"><img alt="徽章 切换徽章" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>徽章 切换徽章</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1548946" data-length="25108" data-type="image/gif">
+        <div class="asset-preview"><img alt="徽章 切换无徽章" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>徽章 切换无徽章</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1574054" data-length="33373" data-type="image/gif">
+        <div class="asset-preview"><img alt="无徽章 有徽章" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>无徽章 有徽章</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>摇摆 <span>12</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1607427" data-length="22129" data-type="image/gif">
+        <div class="asset-preview"><img alt="4摇摆 整个符号 固定 向上" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>4摇摆 整个符号 固定 向上</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1629556" data-length="22930" data-type="image/gif">
+        <div class="asset-preview"><img alt="4摇摆 整个符号 固定 向下" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>4摇摆 整个符号 固定 向下</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1652486" data-length="21824" data-type="image/gif">
+        <div class="asset-preview"><img alt="4摇摆 整个符号 固定 向右" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>4摇摆 整个符号 固定 向右</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1674310" data-length="22153" data-type="image/gif">
+        <div class="asset-preview"><img alt="4摇摆 整个符号 固定 向左" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>4摇摆 整个符号 固定 向左</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1696463" data-length="31798" data-type="image/gif">
+        <div class="asset-preview"><img alt="4摇摆 整个符号 固定 逆时针" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>4摇摆 整个符号 固定 逆时针</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1728261" data-length="31688" data-type="image/gif">
+        <div class="asset-preview"><img alt="4摇摆 整个符号 固定 顺时针" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>4摇摆 整个符号 固定 顺时针</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1759949" data-length="21577" data-type="image/gif">
+        <div class="asset-preview"><img alt="摇摆 按图层 固定 向上" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>摇摆 按图层 固定 向上</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1781526" data-length="21539" data-type="image/gif">
+        <div class="asset-preview"><img alt="摇摆 按图层 固定 向下" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>摇摆 按图层 固定 向下</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1803065" data-length="21167" data-type="image/gif">
+        <div class="asset-preview"><img alt="摇摆 按图层 固定 向右" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>摇摆 按图层 固定 向右</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1824232" data-length="21268" data-type="image/gif">
+        <div class="asset-preview"><img alt="摇摆 按图层 固定 向左" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>摇摆 按图层 固定 向左</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1845500" data-length="29561" data-type="image/gif">
+        <div class="asset-preview"><img alt="摇摆 按图层 固定 逆时针" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>摇摆 按图层 固定 逆时针</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1875061" data-length="29605" data-type="image/gif">
+        <div class="asset-preview"><img alt="摇摆 按图层 固定 顺时针" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>摇摆 按图层 固定 顺时针</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>旋转 <span>4</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="1904666" data-length="97166" data-type="image/gif">
+        <div class="asset-preview"><img alt="5旋转 逆时针 循环" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>5旋转 逆时针 循环</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2001832" data-length="97146" data-type="image/gif">
+        <div class="asset-preview"><img alt="5旋转 顺时针 循环" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>5旋转 顺时针 循环</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2098978" data-length="98761" data-type="image/gif">
+        <div class="asset-preview"><img alt="旋转 逆时针" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>旋转 逆时针</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2197739" data-length="97476" data-type="image/gif">
+        <div class="asset-preview"><img alt="旋转 顺时针 1" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>旋转 顺时针 1</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>替换 <span>5</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2295215" data-length="14127" data-type="image/gif">
+        <div class="asset-preview"><img alt="9替换 按图层 向上向下" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>9替换 按图层 向上向下</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2309342" data-length="291105" data-type="image/gif">
+        <div class="asset-preview"><img alt="9替换 魔术替换 1" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>9替换 魔术替换 1</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2600447" data-length="12647" data-type="image/gif">
+        <div class="asset-preview"><img alt="9替换 魔术替换" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>9替换 魔术替换</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2613094" data-length="21397" data-type="image/gif">
+        <div class="asset-preview"><img alt="9魔术替换 2" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>9魔术替换 2</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2634491" data-length="26930" data-type="image/gif">
+        <div class="asset-preview"><img alt="替换新" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>替换新</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>消失 <span>4</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2661421" data-length="4951" data-type="image/gif">
+        <div class="asset-preview"><img alt="10消失 按图层 向上" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>10消失 按图层 向上</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2666372" data-length="4775" data-type="image/gif">
+        <div class="asset-preview"><img alt="10消失 按图层 向下" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>10消失 按图层 向下</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2671147" data-length="6540" data-type="image/gif">
+        <div class="asset-preview"><img alt="10消失 整个符号 向上" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>10消失 整个符号 向上</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2677687" data-length="4989" data-type="image/gif">
+        <div class="asset-preview"><img alt="10消失 整个符号 向下" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>10消失 整个符号 向下</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>累加 <span>4</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2682676" data-length="7839" data-type="image/gif">
+        <div class="asset-preview"><img alt="8累加 调暗" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>8累加 调暗</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2690515" data-length="7836" data-type="image/gif">
+        <div class="asset-preview"><img alt="8累加 调暗 反向" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>8累加 调暗 反向</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2698351" data-length="7442" data-type="image/gif">
+        <div class="asset-preview"><img alt="8累加 隐藏" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>8累加 隐藏</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2705793" data-length="7291" data-type="image/gif">
+        <div class="asset-preview"><img alt="8累加 隐藏 反向" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>8累加 隐藏 反向</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>缩放 <span>4</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2713084" data-length="18152" data-type="image/gif">
+        <div class="asset-preview"><img alt="3缩放 按图层 向上" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>3缩放 按图层 向上</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2731236" data-length="12831" data-type="image/gif">
+        <div class="asset-preview"><img alt="3缩放 按图层 向下" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>3缩放 按图层 向下</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2744067" data-length="23830" data-type="image/gif">
+        <div class="asset-preview"><img alt="3缩放 整个符号 向上" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>3缩放 整个符号 向上</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2767897" data-length="14014" data-type="image/gif">
+        <div class="asset-preview"><img alt="3缩放 整个符号 向下" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>3缩放 整个符号 向下</a></figcaption>
+      </figure></div></details><details class="asset-group"><summary>迭代 <span>4</span></summary><div class="asset-grid"><figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2781911" data-length="11194" data-type="image/gif">
+        <div class="asset-preview"><img alt="8迭代 调暗" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>8迭代 调暗</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2793105" data-length="16735" data-type="image/gif">
+        <div class="asset-preview"><img alt="8迭代 调暗 反向" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>8迭代 调暗 反向</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2809840" data-length="10452" data-type="image/gif">
+        <div class="asset-preview"><img alt="8迭代 隐藏" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>8迭代 隐藏</a></figcaption>
+      </figure>
+<figure class="asset-card" data-pack="gd-collection-8b97eeff27827a69.bin" data-offset="2820292" data-length="15715" data-type="image/gif">
+        <div class="asset-preview"><img alt="8迭代 隐藏 反向" decoding="async" hidden><button type="button" data-asset-retry hidden>重新加载</button></div>
+        <figcaption><a data-asset-link>8迭代 隐藏 反向</a></figcaption>
+      </figure></div></details>
+  </section>
     <nav class="case-footer" aria-label="继续浏览"><a href="./#symbols">返回作品时间线</a><a href="assistant.html"><span>下一个项目</span>理想同学 · 实时角色</a></nav>
   </main>
   <footer class="footer frame"><span>高地 · GAO DI</span><a href="https://github.com/gaodi-iiiiii" rel="me">GitHub</a><a href="#top">回到顶部</a></footer>
